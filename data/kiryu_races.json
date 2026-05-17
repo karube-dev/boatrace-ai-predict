@@ -1,0 +1,7060 @@
+[
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 1,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 3839,
+        "name": "川合 理司 静岡/静岡",
+        "class": "B1",
+        "age": 49,
+        "weight": 56.6,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.52,
+          "2ren_rate": 25.0,
+          "3ren_rate": 43.18
+        },
+        "local": {
+          "win_rate": 3.5,
+          "2ren_rate": 9.09,
+          "3ren_rate": 22.73
+        },
+        "motor": {
+          "no": 44,
+          "2ren_rate": 28.57,
+          "3ren_rate": 46.75
+        },
+        "boat_no": {
+          "no": 42,
+          "2ren_rate": 41.86,
+          "3ren_rate": 54.65
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 3385,
+        "name": "渡邉 睦広 東京/神奈川",
+        "class": "A2",
+        "age": 56,
+        "weight": 51.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.28,
+          "2ren_rate": 31.3,
+          "3ren_rate": 52.17
+        },
+        "local": {
+          "win_rate": 5.85,
+          "2ren_rate": 25.0,
+          "3ren_rate": 60.0
+        },
+        "motor": {
+          "no": 48,
+          "2ren_rate": 25.33,
+          "3ren_rate": 44.0
+        },
+        "boat_no": {
+          "no": 26,
+          "2ren_rate": 37.08,
+          "3ren_rate": 53.93
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 4113,
+        "name": "木村 浩士 群馬/群馬",
+        "class": "B1",
+        "age": 44,
+        "weight": 54.3,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.6,
+          "2ren_rate": 25.69,
+          "3ren_rate": 41.28
+        },
+        "local": {
+          "win_rate": 4.93,
+          "2ren_rate": 30.59,
+          "3ren_rate": 45.88
+        },
+        "motor": {
+          "no": 63,
+          "2ren_rate": 26.98,
+          "3ren_rate": 42.86
+        },
+        "boat_no": {
+          "no": 16,
+          "2ren_rate": 21.74,
+          "3ren_rate": 43.48
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 4066,
+        "name": "東本 勝利 三重/三重",
+        "class": "A1",
+        "age": 45,
+        "weight": 52.8,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.56,
+          "2ren_rate": 44.72,
+          "3ren_rate": 74.8
+        },
+        "local": {
+          "win_rate": 5.84,
+          "2ren_rate": 26.32,
+          "3ren_rate": 63.16
+        },
+        "motor": {
+          "no": 56,
+          "2ren_rate": 40.43,
+          "3ren_rate": 57.45
+        },
+        "boat_no": {
+          "no": 68,
+          "2ren_rate": 34.88,
+          "3ren_rate": 53.49
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 5022,
+        "name": "伊藤 尚汰 福岡/福岡",
+        "class": "B1",
+        "age": 30,
+        "weight": 50.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.43,
+          "2ren_rate": 20.78,
+          "3ren_rate": 40.26
+        },
+        "local": {
+          "win_rate": 3.43,
+          "2ren_rate": 10.71,
+          "3ren_rate": 21.43
+        },
+        "motor": {
+          "no": 54,
+          "2ren_rate": 33.78,
+          "3ren_rate": 41.89
+        },
+        "boat_no": {
+          "no": 41,
+          "2ren_rate": 32.97,
+          "3ren_rate": 49.45
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 5216,
+        "name": "長谷川 晴哉 群馬/群馬",
+        "class": "B1",
+        "age": 25,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.21,
+          "2ren_rate": 50.0,
+          "3ren_rate": 65.96
+        },
+        "local": {
+          "win_rate": 5.51,
+          "2ren_rate": 32.38,
+          "3ren_rate": 54.29
+        },
+        "motor": {
+          "no": 12,
+          "2ren_rate": 44.19,
+          "3ren_rate": 59.3
+        },
+        "boat_no": {
+          "no": 49,
+          "2ren_rate": 19.05,
+          "3ren_rate": 28.57
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "6",
+          "name": "5216長谷川　晴哉",
+          "time": "1'49\"1"
+        },
+        {
+          "rank": 2,
+          "frame": "2",
+          "name": "3385渡邉　　睦広",
+          "time": "1'51\"5"
+        },
+        {
+          "rank": 3,
+          "frame": "3",
+          "name": "4113木村　　浩士",
+          "time": "1'52\"9"
+        },
+        {
+          "rank": 4,
+          "frame": "4",
+          "name": "4066東本　　勝利",
+          "time": "1'54\"0"
+        },
+        {
+          "rank": 5,
+          "frame": "1",
+          "name": "3839川合　　理司",
+          "time": "1'56\"0"
+        },
+        {
+          "rank": 6,
+          "frame": "5",
+          "name": "5022伊藤　　尚汰",
+          "time": "1'58\"7"
+        },
+        {
+          "rank": 2,
+          "frame": "¥160",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "6-2-3",
+      "trifecta_odds": 15530,
+      "trifecta_popularity": 71,
+      "trick": "まくり"
+    },
+    "odds_3t": [
+      {
+        "combo": "4-6-5",
+        "odds": 21.4
+      },
+      {
+        "combo": "4-6-2",
+        "odds": 22.0
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 24.8
+      },
+      {
+        "combo": "4-5-6",
+        "odds": 25.8
+      },
+      {
+        "combo": "1-4-6",
+        "odds": 27.8
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 28.3
+      },
+      {
+        "combo": "1-2-4",
+        "odds": 29.4
+      },
+      {
+        "combo": "2-4-6",
+        "odds": 31.6
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 32.6
+      },
+      {
+        "combo": "4-6-1",
+        "odds": 34.5
+      },
+      {
+        "combo": "1-6-4",
+        "odds": 41.4
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 44.8
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 45.8
+      },
+      {
+        "combo": "6-4-2",
+        "odds": 45.8
+      },
+      {
+        "combo": "1-2-3",
+        "odds": 46.1
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 46.8
+      },
+      {
+        "combo": "6-4-5",
+        "odds": 47.6
+      },
+      {
+        "combo": "1-3-4",
+        "odds": 49.3
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 50.5
+      },
+      {
+        "combo": "4-6-3",
+        "odds": 51.1
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 52.3
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 52.6
+      },
+      {
+        "combo": "1-2-6",
+        "odds": 54.7
+      },
+      {
+        "combo": "2-6-4",
+        "odds": 56.2
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 57.5
+      },
+      {
+        "combo": "6-4-1",
+        "odds": 60.2
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 60.8
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 61.2
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 62.6
+      },
+      {
+        "combo": "4-5-2",
+        "odds": 63.1
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 65.8
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 71.3
+      },
+      {
+        "combo": "1-6-2",
+        "odds": 72.2
+      },
+      {
+        "combo": "4-3-6",
+        "odds": 72.5
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 76.3
+      },
+      {
+        "combo": "3-4-6",
+        "odds": 77.4
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 78.4
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 79.1
+      },
+      {
+        "combo": "5-4-6",
+        "odds": 80.5
+      },
+      {
+        "combo": "6-5-4",
+        "odds": 82.6
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 83.4
+      },
+      {
+        "combo": "4-5-1",
+        "odds": 83.4
+      },
+      {
+        "combo": "4-1-3",
+        "odds": 83.6
+      },
+      {
+        "combo": "6-4-3",
+        "odds": 85.4
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 86.3
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 90.8
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 91.0
+      },
+      {
+        "combo": "5-6-4",
+        "odds": 92.2
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 98.0
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 104.5
+      },
+      {
+        "combo": "3-6-4",
+        "odds": 106.4
+      },
+      {
+        "combo": "1-6-3",
+        "odds": 108.7
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 117.4
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 118.9
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 121.6
+      },
+      {
+        "combo": "6-3-4",
+        "odds": 123.0
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 124.6
+      },
+      {
+        "combo": "2-6-1",
+        "odds": 125.4
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 125.6
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 129.5
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 132.9
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 133.6
+      },
+      {
+        "combo": "4-5-3",
+        "odds": 134.3
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 135.4
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 141.9
+      },
+      {
+        "combo": "1-6-5",
+        "odds": 143.8
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 150.5
+      },
+      {
+        "combo": "2-6-3",
+        "odds": 152.2
+      },
+      {
+        "combo": "3-6-2",
+        "odds": 154.3
+      },
+      {
+        "combo": "2-6-5",
+        "odds": 154.7
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 155.3
+      },
+      {
+        "combo": "4-3-5",
+        "odds": 155.5
+      },
+      {
+        "combo": "1-3-5",
+        "odds": 160.8
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 161.8
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 162.2
+      },
+      {
+        "combo": "3-4-5",
+        "odds": 163.4
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 169.2
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 171.4
+      },
+      {
+        "combo": "1-5-4",
+        "odds": 176.7
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 181.5
+      },
+      {
+        "combo": "2-5-4",
+        "odds": 191.4
+      },
+      {
+        "combo": "3-6-1",
+        "odds": 195.6
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 196.3
+      },
+      {
+        "combo": "2-5-6",
+        "odds": 206.9
+      },
+      {
+        "combo": "1-5-6",
+        "odds": 207.7
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 224.1
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 226.6
+      },
+      {
+        "combo": "3-6-5",
+        "odds": 233.4
+      },
+      {
+        "combo": "5-4-2",
+        "odds": 237.8
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 238.7
+      },
+      {
+        "combo": "3-5-4",
+        "odds": 245.6
+      },
+      {
+        "combo": "6-5-2",
+        "odds": 246.3
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 259.9
+      },
+      {
+        "combo": "3-5-6",
+        "odds": 294.6
+      },
+      {
+        "combo": "1-5-2",
+        "odds": 300.5
+      },
+      {
+        "combo": "6-5-1",
+        "odds": 302.1
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 309.4
+      },
+      {
+        "combo": "5-4-1",
+        "odds": 325.7
+      },
+      {
+        "combo": "6-3-5",
+        "odds": 339.3
+      },
+      {
+        "combo": "5-6-2",
+        "odds": 347.2
+      },
+      {
+        "combo": "1-5-3",
+        "odds": 350.6
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 358.4
+      },
+      {
+        "combo": "6-5-3",
+        "odds": 375.7
+      },
+      {
+        "combo": "2-5-1",
+        "odds": 382.9
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 387.9
+      },
+      {
+        "combo": "2-5-3",
+        "odds": 410.1
+      },
+      {
+        "combo": "3-5-2",
+        "odds": 433.0
+      },
+      {
+        "combo": "5-6-1",
+        "odds": 450.4
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 457.4
+      },
+      {
+        "combo": "5-4-3",
+        "odds": 476.9
+      },
+      {
+        "combo": "3-5-1",
+        "odds": 489.9
+      },
+      {
+        "combo": "5-6-3",
+        "odds": 546.9
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 564.1
+      },
+      {
+        "combo": "5-3-4",
+        "odds": 571.3
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 645.6
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 672.3
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 680.0
+      },
+      {
+        "combo": "5-3-6",
+        "odds": 695.8
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 754.6
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 977.2
+      }
+    ],
+    "id": "kiryu_01_20250512_R1"
+  },
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 2,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 4461,
+        "name": "安田 吉宏 三重/岐阜",
+        "class": "B1",
+        "age": 39,
+        "weight": 57.9,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.1,
+          "2ren_rate": 18.18,
+          "3ren_rate": 35.06
+        },
+        "local": {
+          "win_rate": 0.0,
+          "2ren_rate": 0.0,
+          "3ren_rate": 0.0
+        },
+        "motor": {
+          "no": 26,
+          "2ren_rate": 32.43,
+          "3ren_rate": 50.0
+        },
+        "boat_no": {
+          "no": 39,
+          "2ren_rate": 20.0,
+          "3ren_rate": 37.33
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 3602,
+        "name": "奥平 拓也 東京/千葉",
+        "class": "B1",
+        "age": 55,
+        "weight": 52.1,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.02,
+          "2ren_rate": 32.61,
+          "3ren_rate": 48.91
+        },
+        "local": {
+          "win_rate": 4.25,
+          "2ren_rate": 20.45,
+          "3ren_rate": 36.36
+        },
+        "motor": {
+          "no": 58,
+          "2ren_rate": 33.33,
+          "3ren_rate": 51.39
+        },
+        "boat_no": {
+          "no": 29,
+          "2ren_rate": 35.16,
+          "3ren_rate": 58.24
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 5002,
+        "name": "上田 健太 愛知/愛知",
+        "class": "A2",
+        "age": 29,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.34,
+          "2ren_rate": 51.81,
+          "3ren_rate": 67.47
+        },
+        "local": {
+          "win_rate": 5.56,
+          "2ren_rate": 33.33,
+          "3ren_rate": 55.56
+        },
+        "motor": {
+          "no": 65,
+          "2ren_rate": 26.79,
+          "3ren_rate": 35.71
+        },
+        "boat_no": {
+          "no": 31,
+          "2ren_rate": 25.84,
+          "3ren_rate": 46.07
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 4074,
+        "name": "柳沢 一 愛知/愛知",
+        "class": "A1",
+        "age": 44,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.46,
+          "2ren_rate": 43.12,
+          "3ren_rate": 64.22
+        },
+        "local": {
+          "win_rate": 6.65,
+          "2ren_rate": 47.06,
+          "3ren_rate": 64.71
+        },
+        "motor": {
+          "no": 36,
+          "2ren_rate": 44.87,
+          "3ren_rate": 57.69
+        },
+        "boat_no": {
+          "no": 54,
+          "2ren_rate": 35.16,
+          "3ren_rate": 53.85
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 5271,
+        "name": "杉山 太陽 福岡/福岡",
+        "class": "B1",
+        "age": 23,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 3.23,
+          "2ren_rate": 12.33,
+          "3ren_rate": 24.66
+        },
+        "local": {
+          "win_rate": 0.0,
+          "2ren_rate": 0.0,
+          "3ren_rate": 0.0
+        },
+        "motor": {
+          "no": 75,
+          "2ren_rate": 13.04,
+          "3ren_rate": 21.74
+        },
+        "boat_no": {
+          "no": 38,
+          "2ren_rate": 32.58,
+          "3ren_rate": 50.56
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 3722,
+        "name": "西村 秀樹 福岡/福岡",
+        "class": "B1",
+        "age": 54,
+        "weight": 52.3,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 3.89,
+          "2ren_rate": 18.67,
+          "3ren_rate": 28.0
+        },
+        "local": {
+          "win_rate": 3.56,
+          "2ren_rate": 22.22,
+          "3ren_rate": 22.22
+        },
+        "motor": {
+          "no": 43,
+          "2ren_rate": 16.0,
+          "3ren_rate": 40.0
+        },
+        "boat_no": {
+          "no": 43,
+          "2ren_rate": 40.0,
+          "3ren_rate": 58.82
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "4",
+          "name": "4074柳沢　　　一",
+          "time": "1'50\"1"
+        },
+        {
+          "rank": 2,
+          "frame": "2",
+          "name": "3602奥平　　拓也",
+          "time": "1'51\"2"
+        },
+        {
+          "rank": 3,
+          "frame": "3",
+          "name": "5002上田　　健太",
+          "time": "1'53\"1"
+        },
+        {
+          "rank": 4,
+          "frame": "6",
+          "name": "3722西村　　秀樹",
+          "time": "1'54\"8"
+        },
+        {
+          "rank": 5,
+          "frame": "5",
+          "name": "5271杉山　　太陽",
+          "time": "1'56\"7"
+        },
+        {
+          "rank": 6,
+          "frame": "1",
+          "name": "4461安田　　吉宏",
+          "time": "1'57\"6"
+        },
+        {
+          "rank": 2,
+          "frame": "¥190",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "4-2-3",
+      "trifecta_odds": 2210,
+      "trifecta_popularity": 7,
+      "trick": "差し"
+    },
+    "odds_3t": [
+      {
+        "combo": "4-1-3",
+        "odds": 14.9
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 15.6
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 18.9
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 19.0
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 20.1
+      },
+      {
+        "combo": "1-3-4",
+        "odds": 21.2
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 22.1
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 23.8
+      },
+      {
+        "combo": "1-2-4",
+        "odds": 24.6
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 24.6
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 26.4
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 30.6
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 30.7
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 30.8
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 31.2
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 32.4
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 34.3
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 36.7
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 37.9
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 42.9
+      },
+      {
+        "combo": "1-2-3",
+        "odds": 45.9
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 49.2
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 53.1
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 62.5
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 63.3
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 71.0
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 73.5
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 85.2
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 86.8
+      },
+      {
+        "combo": "1-3-5",
+        "odds": 163.7
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 165.9
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 182.0
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 187.4
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 195.7
+      },
+      {
+        "combo": "1-2-6",
+        "odds": 244.5
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 250.7
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 256.3
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 272.7
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 280.4
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 303.6
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 312.6
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 326.8
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 343.1
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 632.7
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 645.6
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 693.8
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 753.3
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 760.5
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 819.6
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 909.1
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 976.5
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 982.5
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 1027.0
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 1033.0
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 1098.0
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 1129.0
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 1138.0
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 1216.0
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 1307.0
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 1614.0
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 1682.0
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 1929.0
+      }
+    ],
+    "id": "kiryu_01_20250512_R2"
+  },
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 3,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 4215,
+        "name": "吉島 祥之 愛知/愛知",
+        "class": "A2",
+        "age": 40,
+        "weight": 54.1,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.47,
+          "2ren_rate": 34.91,
+          "3ren_rate": 52.83
+        },
+        "local": {
+          "win_rate": 6.19,
+          "2ren_rate": 43.75,
+          "3ren_rate": 50.0
+        },
+        "motor": {
+          "no": 57,
+          "2ren_rate": 19.51,
+          "3ren_rate": 29.27
+        },
+        "boat_no": {
+          "no": 65,
+          "2ren_rate": 32.58,
+          "3ren_rate": 44.94
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 4697,
+        "name": "國弘 翔平 福岡/福岡",
+        "class": "B1",
+        "age": 38,
+        "weight": 50.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.18,
+          "2ren_rate": 21.21,
+          "3ren_rate": 35.35
+        },
+        "local": {
+          "win_rate": 4.38,
+          "2ren_rate": 18.75,
+          "3ren_rate": 37.5
+        },
+        "motor": {
+          "no": 59,
+          "2ren_rate": 30.0,
+          "3ren_rate": 48.57
+        },
+        "boat_no": {
+          "no": 63,
+          "2ren_rate": 22.78,
+          "3ren_rate": 44.3
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 5083,
+        "name": "柳瀬 幹太 山口/山口",
+        "class": "B1",
+        "age": 26,
+        "weight": 53.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.74,
+          "2ren_rate": 32.99,
+          "3ren_rate": 43.3
+        },
+        "local": {
+          "win_rate": 0.0,
+          "2ren_rate": 0.0,
+          "3ren_rate": 0.0
+        },
+        "motor": {
+          "no": 72,
+          "2ren_rate": 21.62,
+          "3ren_rate": 43.24
+        },
+        "boat_no": {
+          "no": 48,
+          "2ren_rate": 29.11,
+          "3ren_rate": 44.3
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 3591,
+        "name": "後藤 孝義 静岡/静岡",
+        "class": "B2",
+        "age": 56,
+        "weight": 52.3,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 3.64,
+          "2ren_rate": 12.5,
+          "3ren_rate": 26.56
+        },
+        "local": {
+          "win_rate": 0.0,
+          "2ren_rate": 0.0,
+          "3ren_rate": 0.0
+        },
+        "motor": {
+          "no": 53,
+          "2ren_rate": 32.05,
+          "3ren_rate": 56.41
+        },
+        "boat_no": {
+          "no": 34,
+          "2ren_rate": 34.44,
+          "3ren_rate": 48.89
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 4466,
+        "name": "南 佑典 三重/三重",
+        "class": "A2",
+        "age": 38,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.65,
+          "2ren_rate": 36.97,
+          "3ren_rate": 58.82
+        },
+        "local": {
+          "win_rate": 5.11,
+          "2ren_rate": 31.58,
+          "3ren_rate": 52.63
+        },
+        "motor": {
+          "no": 61,
+          "2ren_rate": 28.57,
+          "3ren_rate": 42.86
+        },
+        "boat_no": {
+          "no": 71,
+          "2ren_rate": 15.07,
+          "3ren_rate": 31.51
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 4682,
+        "name": "大上 卓人 広島/広島",
+        "class": "A1",
+        "age": 34,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 7.18,
+          "2ren_rate": 52.34,
+          "3ren_rate": 72.66
+        },
+        "local": {
+          "win_rate": 6.69,
+          "2ren_rate": 47.22,
+          "3ren_rate": 72.22
+        },
+        "motor": {
+          "no": 19,
+          "2ren_rate": 20.0,
+          "3ren_rate": 37.78
+        },
+        "boat_no": {
+          "no": 27,
+          "2ren_rate": 34.78,
+          "3ren_rate": 52.17
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "1",
+          "name": "4215吉島　　祥之",
+          "time": "1'50\"1"
+        },
+        {
+          "rank": 2,
+          "frame": "2",
+          "name": "4697國弘　　翔平",
+          "time": "1'51\"6"
+        },
+        {
+          "rank": 3,
+          "frame": "5",
+          "name": "4466南　　　佑典",
+          "time": "1'52\"4"
+        },
+        {
+          "rank": 4,
+          "frame": "6",
+          "name": "4682大上　　卓人",
+          "time": "1'54\"1"
+        },
+        {
+          "rank": 5,
+          "frame": "4",
+          "name": "3591後藤　　孝義",
+          "time": "1'55\"8"
+        },
+        {
+          "rank": 6,
+          "frame": "3",
+          "name": "5083柳瀬　　幹太",
+          "time": "1'56\"9"
+        },
+        {
+          "rank": 2,
+          "frame": "¥300",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "1-2-5",
+      "trifecta_odds": 1860,
+      "trifecta_popularity": 6,
+      "trick": "逃げ"
+    },
+    "odds_3t": [
+      {
+        "combo": "1-2-6",
+        "odds": 11.2
+      },
+      {
+        "combo": "1-6-2",
+        "odds": 12.5
+      },
+      {
+        "combo": "1-6-5",
+        "odds": 14.2
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 16.3
+      },
+      {
+        "combo": "1-5-6",
+        "odds": 17.5
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 18.6
+      },
+      {
+        "combo": "1-6-3",
+        "odds": 21.3
+      },
+      {
+        "combo": "1-2-3",
+        "odds": 24.0
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 28.0
+      },
+      {
+        "combo": "1-3-5",
+        "odds": 28.9
+      },
+      {
+        "combo": "1-5-2",
+        "odds": 32.3
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 33.4
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 33.6
+      },
+      {
+        "combo": "1-6-4",
+        "odds": 35.0
+      },
+      {
+        "combo": "1-4-6",
+        "odds": 36.7
+      },
+      {
+        "combo": "1-2-4",
+        "odds": 40.5
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 52.0
+      },
+      {
+        "combo": "1-5-3",
+        "odds": 54.4
+      },
+      {
+        "combo": "6-5-1",
+        "odds": 55.5
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 57.2
+      },
+      {
+        "combo": "1-3-4",
+        "odds": 61.2
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 61.5
+      },
+      {
+        "combo": "5-6-1",
+        "odds": 64.9
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 66.1
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 67.9
+      },
+      {
+        "combo": "1-5-4",
+        "odds": 75.5
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 75.8
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 76.9
+      },
+      {
+        "combo": "2-6-1",
+        "odds": 78.7
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 88.6
+      },
+      {
+        "combo": "3-6-1",
+        "odds": 106.9
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 109.4
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 113.9
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 116.0
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 116.7
+      },
+      {
+        "combo": "6-5-2",
+        "odds": 123.6
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 124.5
+      },
+      {
+        "combo": "5-6-2",
+        "odds": 126.5
+      },
+      {
+        "combo": "4-5-6",
+        "odds": 128.1
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 129.2
+      },
+      {
+        "combo": "2-6-5",
+        "odds": 133.4
+      },
+      {
+        "combo": "4-6-5",
+        "odds": 133.7
+      },
+      {
+        "combo": "3-6-5",
+        "odds": 136.5
+      },
+      {
+        "combo": "4-6-1",
+        "odds": 139.8
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 141.5
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 142.0
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 142.8
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 150.4
+      },
+      {
+        "combo": "3-5-6",
+        "odds": 152.0
+      },
+      {
+        "combo": "2-5-6",
+        "odds": 162.4
+      },
+      {
+        "combo": "6-5-4",
+        "odds": 165.8
+      },
+      {
+        "combo": "5-6-4",
+        "odds": 168.3
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 172.9
+      },
+      {
+        "combo": "6-4-1",
+        "odds": 177.6
+      },
+      {
+        "combo": "6-5-3",
+        "odds": 181.8
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 187.5
+      },
+      {
+        "combo": "2-6-3",
+        "odds": 191.7
+      },
+      {
+        "combo": "3-6-2",
+        "odds": 191.9
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 193.5
+      },
+      {
+        "combo": "5-6-3",
+        "odds": 195.3
+      },
+      {
+        "combo": "6-4-5",
+        "odds": 200.2
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 204.1
+      },
+      {
+        "combo": "5-4-6",
+        "odds": 208.2
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 210.0
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 210.3
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 211.3
+      },
+      {
+        "combo": "4-6-2",
+        "odds": 217.0
+      },
+      {
+        "combo": "6-3-5",
+        "odds": 218.0
+      },
+      {
+        "combo": "3-5-1",
+        "odds": 223.0
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 227.2
+      },
+      {
+        "combo": "2-5-1",
+        "odds": 234.2
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 243.6
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 246.6
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 247.8
+      },
+      {
+        "combo": "6-4-2",
+        "odds": 256.6
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 262.2
+      },
+      {
+        "combo": "2-6-4",
+        "odds": 262.7
+      },
+      {
+        "combo": "4-5-1",
+        "odds": 264.6
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 270.5
+      },
+      {
+        "combo": "3-6-4",
+        "odds": 272.6
+      },
+      {
+        "combo": "2-4-6",
+        "odds": 275.1
+      },
+      {
+        "combo": "5-3-6",
+        "odds": 277.3
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 280.5
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 280.5
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 309.9
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 318.1
+      },
+      {
+        "combo": "3-4-6",
+        "odds": 354.7
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 356.5
+      },
+      {
+        "combo": "6-3-4",
+        "odds": 400.9
+      },
+      {
+        "combo": "2-5-3",
+        "odds": 402.0
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 411.2
+      },
+      {
+        "combo": "3-5-2",
+        "odds": 417.1
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 423.2
+      },
+      {
+        "combo": "4-6-3",
+        "odds": 444.0
+      },
+      {
+        "combo": "5-4-1",
+        "odds": 446.7
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 449.5
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 471.5
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 477.7
+      },
+      {
+        "combo": "6-4-3",
+        "odds": 482.5
+      },
+      {
+        "combo": "4-1-3",
+        "odds": 485.7
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 485.7
+      },
+      {
+        "combo": "4-5-2",
+        "odds": 516.9
+      },
+      {
+        "combo": "4-3-6",
+        "odds": 556.7
+      },
+      {
+        "combo": "3-5-4",
+        "odds": 583.6
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 608.2
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 613.3
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 615.9
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 615.9
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 615.9
+      },
+      {
+        "combo": "3-4-5",
+        "odds": 621.2
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 654.9
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 664.0
+      },
+      {
+        "combo": "2-5-4",
+        "odds": 670.1
+      },
+      {
+        "combo": "4-5-3",
+        "odds": 676.4
+      },
+      {
+        "combo": "5-4-2",
+        "odds": 679.5
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 753.9
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 782.4
+      },
+      {
+        "combo": "4-3-5",
+        "odds": 856.5
+      },
+      {
+        "combo": "5-4-3",
+        "odds": 899.0
+      },
+      {
+        "combo": "5-3-4",
+        "odds": 1026.0
+      }
+    ],
+    "id": "kiryu_01_20250512_R3"
+  },
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 4,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 3581,
+        "name": "加木 郁 山口/山口",
+        "class": "B1",
+        "age": 52,
+        "weight": 52.1,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.84,
+          "2ren_rate": 26.73,
+          "3ren_rate": 41.58
+        },
+        "local": {
+          "win_rate": 5.11,
+          "2ren_rate": 33.33,
+          "3ren_rate": 55.56
+        },
+        "motor": {
+          "no": 34,
+          "2ren_rate": 32.14,
+          "3ren_rate": 46.43
+        },
+        "boat_no": {
+          "no": 21,
+          "2ren_rate": 40.66,
+          "3ren_rate": 61.54
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 4669,
+        "name": "井上 茂 福岡/福岡",
+        "class": "B1",
+        "age": 40,
+        "weight": 52.9,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.0,
+          "2ren_rate": 26.25,
+          "3ren_rate": 46.25
+        },
+        "local": {
+          "win_rate": 0.0,
+          "2ren_rate": 0.0,
+          "3ren_rate": 0.0
+        },
+        "motor": {
+          "no": 18,
+          "2ren_rate": 22.41,
+          "3ren_rate": 41.38
+        },
+        "boat_no": {
+          "no": 74,
+          "2ren_rate": 26.23,
+          "3ren_rate": 44.26
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 5033,
+        "name": "藤原 孝斗 愛知/愛知",
+        "class": "B1",
+        "age": 27,
+        "weight": 55.6,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.11,
+          "2ren_rate": 22.12,
+          "3ren_rate": 33.63
+        },
+        "local": {
+          "win_rate": 4.59,
+          "2ren_rate": 30.36,
+          "3ren_rate": 39.29
+        },
+        "motor": {
+          "no": 25,
+          "2ren_rate": 47.62,
+          "3ren_rate": 60.32
+        },
+        "boat_no": {
+          "no": 20,
+          "2ren_rate": 32.94,
+          "3ren_rate": 49.41
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 4233,
+        "name": "亀山 雅幸 群馬/群馬",
+        "class": "A2",
+        "age": 41,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.89,
+          "2ren_rate": 44.26,
+          "3ren_rate": 60.66
+        },
+        "local": {
+          "win_rate": 6.18,
+          "2ren_rate": 44.32,
+          "3ren_rate": 67.05
+        },
+        "motor": {
+          "no": 49,
+          "2ren_rate": 32.5,
+          "3ren_rate": 52.5
+        },
+        "boat_no": {
+          "no": 30,
+          "2ren_rate": 42.7,
+          "3ren_rate": 58.43
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 5015,
+        "name": "高橋 竜矢 広島/広島",
+        "class": "A1",
+        "age": 27,
+        "weight": 52.2,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.6,
+          "2ren_rate": 49.47,
+          "3ren_rate": 69.47
+        },
+        "local": {
+          "win_rate": 5.71,
+          "2ren_rate": 35.29,
+          "3ren_rate": 52.94
+        },
+        "motor": {
+          "no": 50,
+          "2ren_rate": 27.54,
+          "3ren_rate": 43.48
+        },
+        "boat_no": {
+          "no": 44,
+          "2ren_rate": 26.92,
+          "3ren_rate": 46.15
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 4547,
+        "name": "中田 竜太 埼玉/福島",
+        "class": "A1",
+        "age": 37,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 7.19,
+          "2ren_rate": 52.75,
+          "3ren_rate": 73.63
+        },
+        "local": {
+          "win_rate": 9.0,
+          "2ren_rate": 57.14,
+          "3ren_rate": 85.71
+        },
+        "motor": {
+          "no": 64,
+          "2ren_rate": 31.71,
+          "3ren_rate": 50.0
+        },
+        "boat_no": {
+          "no": 35,
+          "2ren_rate": 28.57,
+          "3ren_rate": 41.67
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "4",
+          "name": "4233亀山　　雅幸",
+          "time": "1'49\"2"
+        },
+        {
+          "rank": 2,
+          "frame": "6",
+          "name": "4547中田　　竜太",
+          "time": "1'50\"4"
+        },
+        {
+          "rank": 3,
+          "frame": "3",
+          "name": "5033藤原　　孝斗",
+          "time": "1'52\"7"
+        },
+        {
+          "rank": 4,
+          "frame": "5",
+          "name": "5015高橋　　竜矢",
+          "time": "1'52\"8"
+        },
+        {
+          "rank": 5,
+          "frame": "2",
+          "name": "4669井上　　　茂",
+          "time": "1'54\"1"
+        },
+        {
+          "rank": 6,
+          "frame": "1",
+          "name": "3581加木　　　郁",
+          "time": "1'55\"0"
+        },
+        {
+          "rank": 6,
+          "frame": "¥110",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "4-6-3",
+      "trifecta_odds": 8700,
+      "trifecta_popularity": 40,
+      "trick": "まくり"
+    },
+    "odds_3t": [
+      {
+        "combo": "4-5-6",
+        "odds": 19.7
+      },
+      {
+        "combo": "4-6-5",
+        "odds": 20.1
+      },
+      {
+        "combo": "5-6-4",
+        "odds": 20.3
+      },
+      {
+        "combo": "5-4-6",
+        "odds": 25.2
+      },
+      {
+        "combo": "6-5-4",
+        "odds": 27.8
+      },
+      {
+        "combo": "6-4-5",
+        "odds": 32.5
+      },
+      {
+        "combo": "5-6-2",
+        "odds": 39.2
+      },
+      {
+        "combo": "1-5-6",
+        "odds": 40.3
+      },
+      {
+        "combo": "3-5-6",
+        "odds": 41.7
+      },
+      {
+        "combo": "5-6-1",
+        "odds": 41.8
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 43.3
+      },
+      {
+        "combo": "1-6-5",
+        "odds": 44.5
+      },
+      {
+        "combo": "5-6-3",
+        "odds": 50.1
+      },
+      {
+        "combo": "4-6-2",
+        "odds": 50.4
+      },
+      {
+        "combo": "1-6-4",
+        "odds": 51.0
+      },
+      {
+        "combo": "3-6-5",
+        "odds": 52.1
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 54.1
+      },
+      {
+        "combo": "1-4-6",
+        "odds": 60.0
+      },
+      {
+        "combo": "5-3-6",
+        "odds": 63.4
+      },
+      {
+        "combo": "3-6-4",
+        "odds": 65.0
+      },
+      {
+        "combo": "6-5-1",
+        "odds": 66.1
+      },
+      {
+        "combo": "4-5-1",
+        "odds": 66.4
+      },
+      {
+        "combo": "3-5-4",
+        "odds": 66.6
+      },
+      {
+        "combo": "1-2-6",
+        "odds": 68.9
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 69.1
+      },
+      {
+        "combo": "1-5-4",
+        "odds": 71.9
+      },
+      {
+        "combo": "1-3-5",
+        "odds": 72.3
+      },
+      {
+        "combo": "3-4-6",
+        "odds": 74.3
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 75.2
+      },
+      {
+        "combo": "1-6-3",
+        "odds": 75.5
+      },
+      {
+        "combo": "1-6-2",
+        "odds": 76.2
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 77.0
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 78.6
+      },
+      {
+        "combo": "4-6-1",
+        "odds": 80.4
+      },
+      {
+        "combo": "3-4-5",
+        "odds": 82.6
+      },
+      {
+        "combo": "6-5-3",
+        "odds": 82.7
+      },
+      {
+        "combo": "5-4-1",
+        "odds": 83.3
+      },
+      {
+        "combo": "1-2-4",
+        "odds": 83.5
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 84.8
+      },
+      {
+        "combo": "4-6-3",
+        "odds": 87.0
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 88.4
+      },
+      {
+        "combo": "6-4-1",
+        "odds": 90.0
+      },
+      {
+        "combo": "1-5-2",
+        "odds": 90.3
+      },
+      {
+        "combo": "4-5-2",
+        "odds": 90.9
+      },
+      {
+        "combo": "6-4-3",
+        "odds": 90.9
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 91.0
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 91.5
+      },
+      {
+        "combo": "6-5-2",
+        "odds": 92.9
+      },
+      {
+        "combo": "6-4-2",
+        "odds": 95.6
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 97.1
+      },
+      {
+        "combo": "1-5-3",
+        "odds": 101.8
+      },
+      {
+        "combo": "1-2-3",
+        "odds": 102.9
+      },
+      {
+        "combo": "1-3-4",
+        "odds": 103.8
+      },
+      {
+        "combo": "6-3-4",
+        "odds": 106.5
+      },
+      {
+        "combo": "2-5-6",
+        "odds": 108.4
+      },
+      {
+        "combo": "5-3-4",
+        "odds": 108.8
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 110.9
+      },
+      {
+        "combo": "6-3-5",
+        "odds": 111.2
+      },
+      {
+        "combo": "4-5-3",
+        "odds": 112.5
+      },
+      {
+        "combo": "5-4-3",
+        "odds": 112.6
+      },
+      {
+        "combo": "5-4-2",
+        "odds": 112.8
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 113.0
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 114.5
+      },
+      {
+        "combo": "4-3-6",
+        "odds": 118.4
+      },
+      {
+        "combo": "2-6-5",
+        "odds": 118.6
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 119.8
+      },
+      {
+        "combo": "3-5-1",
+        "odds": 124.5
+      },
+      {
+        "combo": "2-6-4",
+        "odds": 132.4
+      },
+      {
+        "combo": "4-3-5",
+        "odds": 136.5
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 136.6
+      },
+      {
+        "combo": "3-6-1",
+        "odds": 137.3
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 138.1
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 138.1
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 140.1
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 141.1
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 143.5
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 145.6
+      },
+      {
+        "combo": "3-6-2",
+        "odds": 147.4
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 148.0
+      },
+      {
+        "combo": "2-4-6",
+        "odds": 154.9
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 158.6
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 163.6
+      },
+      {
+        "combo": "3-5-2",
+        "odds": 166.0
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 166.8
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 174.0
+      },
+      {
+        "combo": "2-5-4",
+        "odds": 181.7
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 184.8
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 192.7
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 194.6
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 195.2
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 204.2
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 209.5
+      },
+      {
+        "combo": "2-6-1",
+        "odds": 213.5
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 214.8
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 215.1
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 215.5
+      },
+      {
+        "combo": "2-6-3",
+        "odds": 217.9
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 226.2
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 230.8
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 231.5
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 232.3
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 235.1
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 236.8
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 244.0
+      },
+      {
+        "combo": "2-5-1",
+        "odds": 248.4
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 249.3
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 265.8
+      },
+      {
+        "combo": "2-5-3",
+        "odds": 270.0
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 270.5
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 270.5
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 279.4
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 291.3
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 325.3
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 333.2
+      },
+      {
+        "combo": "4-1-3",
+        "odds": 340.7
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 341.6
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 366.3
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 375.3
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 377.4
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 391.5
+      }
+    ],
+    "id": "kiryu_01_20250512_R4"
+  },
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 5,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 4798,
+        "name": "浜先 真範 広島/広島",
+        "class": "A2",
+        "age": 32,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 7.2,
+          "2ren_rate": 55.12,
+          "3ren_rate": 77.17
+        },
+        "local": {
+          "win_rate": 5.22,
+          "2ren_rate": 22.22,
+          "3ren_rate": 44.44
+        },
+        "motor": {
+          "no": 42,
+          "2ren_rate": 21.88,
+          "3ren_rate": 42.19
+        },
+        "boat_no": {
+          "no": 50,
+          "2ren_rate": 27.12,
+          "3ren_rate": 44.07
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 5300,
+        "name": "横田 海人 愛知/愛知",
+        "class": "B2",
+        "age": 22,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 2.25,
+          "2ren_rate": 7.34,
+          "3ren_rate": 11.01
+        },
+        "local": {
+          "win_rate": 2.0,
+          "2ren_rate": 12.5,
+          "3ren_rate": 12.5
+        },
+        "motor": {
+          "no": 62,
+          "2ren_rate": 30.77,
+          "3ren_rate": 52.31
+        },
+        "boat_no": {
+          "no": 56,
+          "2ren_rate": 38.2,
+          "3ren_rate": 59.55
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 4471,
+        "name": "新田 泰章 広島/広島",
+        "class": "A2",
+        "age": 38,
+        "weight": 53.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.45,
+          "2ren_rate": 45.13,
+          "3ren_rate": 65.49
+        },
+        "local": {
+          "win_rate": 6.05,
+          "2ren_rate": 26.32,
+          "3ren_rate": 63.16
+        },
+        "motor": {
+          "no": 29,
+          "2ren_rate": 39.78,
+          "3ren_rate": 53.76
+        },
+        "boat_no": {
+          "no": 40,
+          "2ren_rate": 39.77,
+          "3ren_rate": 57.95
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 4465,
+        "name": "大西 賢 東京/茨城",
+        "class": "B1",
+        "age": 38,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.41,
+          "2ren_rate": 23.33,
+          "3ren_rate": 36.67
+        },
+        "local": {
+          "win_rate": 1.33,
+          "2ren_rate": 0.0,
+          "3ren_rate": 0.0
+        },
+        "motor": {
+          "no": 27,
+          "2ren_rate": 32.86,
+          "3ren_rate": 47.14
+        },
+        "boat_no": {
+          "no": 32,
+          "2ren_rate": 35.56,
+          "3ren_rate": 54.44
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 4856,
+        "name": "豊田 健士郎 三重/三重",
+        "class": "A1",
+        "age": 29,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.8,
+          "2ren_rate": 47.32,
+          "3ren_rate": 62.5
+        },
+        "local": {
+          "win_rate": 6.79,
+          "2ren_rate": 52.63,
+          "3ren_rate": 65.79
+        },
+        "motor": {
+          "no": 17,
+          "2ren_rate": 6.52,
+          "3ren_rate": 15.22
+        },
+        "boat_no": {
+          "no": 17,
+          "2ren_rate": 31.25,
+          "3ren_rate": 50.0
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 4939,
+        "name": "宮之原 輝紀 東京/東京",
+        "class": "A1",
+        "age": 27,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 7.01,
+          "2ren_rate": 56.25,
+          "3ren_rate": 69.79
+        },
+        "local": {
+          "win_rate": 7.21,
+          "2ren_rate": 57.89,
+          "3ren_rate": 73.68
+        },
+        "motor": {
+          "no": 70,
+          "2ren_rate": 33.7,
+          "3ren_rate": 51.09
+        },
+        "boat_no": {
+          "no": 60,
+          "2ren_rate": 23.61,
+          "3ren_rate": 40.28
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "1",
+          "name": "4798浜先　　真範",
+          "time": "1'49\"5"
+        },
+        {
+          "rank": 2,
+          "frame": "5",
+          "name": "4856豊田　健士郎",
+          "time": "1'50\"8"
+        },
+        {
+          "rank": 3,
+          "frame": "3",
+          "name": "4471新田　　泰章",
+          "time": "1'52\"5"
+        },
+        {
+          "rank": 4,
+          "frame": "4",
+          "name": "4465大西　　　賢",
+          "time": "1'53\"2"
+        },
+        {
+          "rank": 5,
+          "frame": "6",
+          "name": "4939宮之原　輝紀",
+          "time": "1'54\"6"
+        },
+        {
+          "rank": 6,
+          "frame": "2",
+          "name": "5300横田　　海人",
+          "time": "1'54\"8"
+        },
+        {
+          "rank": 5,
+          "frame": "¥200",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "1-5-3",
+      "trifecta_odds": 1200,
+      "trifecta_popularity": 4,
+      "trick": "逃げ"
+    },
+    "odds_3t": [
+      {
+        "combo": "1-3-5",
+        "odds": 8.1
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 9.7
+      },
+      {
+        "combo": "1-5-3",
+        "odds": 12.0
+      },
+      {
+        "combo": "1-5-6",
+        "odds": 12.0
+      },
+      {
+        "combo": "1-6-5",
+        "odds": 19.5
+      },
+      {
+        "combo": "1-6-3",
+        "odds": 19.6
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 25.0
+      },
+      {
+        "combo": "1-2-3",
+        "odds": 27.9
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 28.7
+      },
+      {
+        "combo": "1-5-2",
+        "odds": 30.4
+      },
+      {
+        "combo": "1-2-6",
+        "odds": 33.2
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 35.4
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 37.3
+      },
+      {
+        "combo": "1-3-4",
+        "odds": 41.9
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 42.2
+      },
+      {
+        "combo": "5-6-1",
+        "odds": 44.9
+      },
+      {
+        "combo": "1-6-2",
+        "odds": 49.7
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 50.9
+      },
+      {
+        "combo": "1-5-4",
+        "odds": 61.4
+      },
+      {
+        "combo": "5-6-3",
+        "odds": 66.0
+      },
+      {
+        "combo": "3-5-6",
+        "odds": 68.7
+      },
+      {
+        "combo": "1-6-4",
+        "odds": 71.0
+      },
+      {
+        "combo": "3-5-1",
+        "odds": 72.6
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 74.4
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 76.7
+      },
+      {
+        "combo": "1-4-6",
+        "odds": 80.1
+      },
+      {
+        "combo": "1-2-4",
+        "odds": 80.7
+      },
+      {
+        "combo": "6-5-1",
+        "odds": 85.5
+      },
+      {
+        "combo": "5-3-6",
+        "odds": 87.3
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 93.6
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 98.1
+      },
+      {
+        "combo": "3-6-5",
+        "odds": 100.0
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 103.2
+      },
+      {
+        "combo": "3-6-1",
+        "odds": 103.4
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 105.8
+      },
+      {
+        "combo": "5-6-2",
+        "odds": 114.6
+      },
+      {
+        "combo": "6-5-3",
+        "odds": 116.6
+      },
+      {
+        "combo": "5-6-4",
+        "odds": 123.4
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 128.9
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 130.6
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 130.9
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 132.2
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 139.9
+      },
+      {
+        "combo": "4-5-6",
+        "odds": 141.6
+      },
+      {
+        "combo": "5-4-6",
+        "odds": 159.8
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 162.2
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 163.6
+      },
+      {
+        "combo": "6-3-5",
+        "odds": 165.7
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 166.4
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 181.5
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 190.7
+      },
+      {
+        "combo": "6-5-4",
+        "odds": 196.5
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 201.4
+      },
+      {
+        "combo": "4-6-5",
+        "odds": 202.3
+      },
+      {
+        "combo": "6-5-2",
+        "odds": 203.8
+      },
+      {
+        "combo": "4-5-1",
+        "odds": 228.2
+      },
+      {
+        "combo": "2-5-6",
+        "odds": 232.3
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 238.3
+      },
+      {
+        "combo": "3-5-2",
+        "odds": 246.9
+      },
+      {
+        "combo": "2-5-1",
+        "odds": 255.3
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 255.5
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 256.6
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 257.7
+      },
+      {
+        "combo": "5-4-1",
+        "odds": 258.8
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 264.3
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 267.8
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 273.9
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 277.3
+      },
+      {
+        "combo": "5-3-4",
+        "odds": 286.7
+      },
+      {
+        "combo": "3-5-4",
+        "odds": 292.0
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 296.3
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 300.3
+      },
+      {
+        "combo": "3-6-2",
+        "odds": 306.7
+      },
+      {
+        "combo": "6-4-5",
+        "odds": 307.4
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 308.7
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 315.8
+      },
+      {
+        "combo": "4-6-1",
+        "odds": 329.0
+      },
+      {
+        "combo": "2-5-3",
+        "odds": 330.8
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 331.4
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 333.5
+      },
+      {
+        "combo": "2-6-1",
+        "odds": 337.3
+      },
+      {
+        "combo": "3-6-4",
+        "odds": 337.9
+      },
+      {
+        "combo": "3-4-6",
+        "odds": 341.7
+      },
+      {
+        "combo": "2-6-5",
+        "odds": 354.5
+      },
+      {
+        "combo": "3-4-5",
+        "odds": 377.0
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 402.6
+      },
+      {
+        "combo": "2-6-3",
+        "odds": 407.2
+      },
+      {
+        "combo": "4-5-3",
+        "odds": 427.4
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 436.7
+      },
+      {
+        "combo": "4-6-3",
+        "odds": 450.8
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 456.5
+      },
+      {
+        "combo": "4-1-3",
+        "odds": 470.8
+      },
+      {
+        "combo": "5-4-3",
+        "odds": 486.6
+      },
+      {
+        "combo": "4-5-2",
+        "odds": 496.0
+      },
+      {
+        "combo": "6-3-4",
+        "odds": 500.1
+      },
+      {
+        "combo": "5-4-2",
+        "odds": 523.3
+      },
+      {
+        "combo": "6-4-1",
+        "odds": 572.1
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 580.4
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 591.8
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 614.9
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 618.1
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 619.1
+      },
+      {
+        "combo": "2-5-4",
+        "odds": 622.3
+      },
+      {
+        "combo": "4-3-6",
+        "odds": 635.5
+      },
+      {
+        "combo": "2-4-6",
+        "odds": 649.1
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 659.8
+      },
+      {
+        "combo": "6-4-3",
+        "odds": 662.2
+      },
+      {
+        "combo": "4-6-2",
+        "odds": 663.4
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 686.1
+      },
+      {
+        "combo": "4-3-5",
+        "odds": 691.4
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 692.7
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 713.2
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 762.8
+      },
+      {
+        "combo": "2-6-4",
+        "odds": 791.2
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 833.1
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 842.9
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 850.8
+      },
+      {
+        "combo": "6-4-2",
+        "odds": 954.1
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 969.4
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 1201.0
+      }
+    ],
+    "id": "kiryu_01_20250512_R5"
+  },
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 6,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 4134,
+        "name": "杉山 貴博 東京/千葉",
+        "class": "A1",
+        "age": 44,
+        "weight": 53.6,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.27,
+          "2ren_rate": 43.43,
+          "3ren_rate": 65.66
+        },
+        "local": {
+          "win_rate": 7.5,
+          "2ren_rate": 65.0,
+          "3ren_rate": 75.0
+        },
+        "motor": {
+          "no": 68,
+          "2ren_rate": 16.07,
+          "3ren_rate": 33.93
+        },
+        "boat_no": {
+          "no": 69,
+          "2ren_rate": 17.39,
+          "3ren_rate": 33.33
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 4203,
+        "name": "小倉 康典 群馬/群馬",
+        "class": "B1",
+        "age": 42,
+        "weight": 51.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.66,
+          "2ren_rate": 27.17,
+          "3ren_rate": 42.39
+        },
+        "local": {
+          "win_rate": 4.54,
+          "2ren_rate": 28.3,
+          "3ren_rate": 41.51
+        },
+        "motor": {
+          "no": 11,
+          "2ren_rate": 25.0,
+          "3ren_rate": 39.47
+        },
+        "boat_no": {
+          "no": 62,
+          "2ren_rate": 37.78,
+          "3ren_rate": 55.56
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 3722,
+        "name": "西村 秀樹 福岡/福岡",
+        "class": "B1",
+        "age": 54,
+        "weight": 52.3,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 3.89,
+          "2ren_rate": 18.67,
+          "3ren_rate": 28.0
+        },
+        "local": {
+          "win_rate": 3.56,
+          "2ren_rate": 22.22,
+          "3ren_rate": 22.22
+        },
+        "motor": {
+          "no": 43,
+          "2ren_rate": 16.0,
+          "3ren_rate": 40.0
+        },
+        "boat_no": {
+          "no": 43,
+          "2ren_rate": 40.0,
+          "3ren_rate": 58.82
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 4271,
+        "name": "川崎 公靖 広島/広島",
+        "class": "B1",
+        "age": 43,
+        "weight": 52.1,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.42,
+          "2ren_rate": 20.39,
+          "3ren_rate": 36.89
+        },
+        "local": {
+          "win_rate": 5.14,
+          "2ren_rate": 28.57,
+          "3ren_rate": 57.14
+        },
+        "motor": {
+          "no": 37,
+          "2ren_rate": 29.27,
+          "3ren_rate": 46.34
+        },
+        "boat_no": {
+          "no": 15,
+          "2ren_rate": 29.63,
+          "3ren_rate": 46.91
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 5237,
+        "name": "永松 良教 福岡/福岡",
+        "class": "B1",
+        "age": 25,
+        "weight": 54.5,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 3.36,
+          "2ren_rate": 16.67,
+          "3ren_rate": 23.33
+        },
+        "local": {
+          "win_rate": 0.0,
+          "2ren_rate": 0.0,
+          "3ren_rate": 0.0
+        },
+        "motor": {
+          "no": 74,
+          "2ren_rate": 33.33,
+          "3ren_rate": 49.38
+        },
+        "boat_no": {
+          "no": 53,
+          "2ren_rate": 44.44,
+          "3ren_rate": 64.44
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 3467,
+        "name": "森 弘行 東京/東京",
+        "class": "B1",
+        "age": 56,
+        "weight": 53.1,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 3.64,
+          "2ren_rate": 18.18,
+          "3ren_rate": 25.76
+        },
+        "local": {
+          "win_rate": 3.89,
+          "2ren_rate": 22.22,
+          "3ren_rate": 33.33
+        },
+        "motor": {
+          "no": 46,
+          "2ren_rate": 30.65,
+          "3ren_rate": 48.39
+        },
+        "boat_no": {
+          "no": 11,
+          "2ren_rate": 42.22,
+          "3ren_rate": 57.78
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "4",
+          "name": "4271川崎　　公靖",
+          "time": "1'50\"4"
+        },
+        {
+          "rank": 2,
+          "frame": "1",
+          "name": "4134杉山　　貴博",
+          "time": "1'51\"4"
+        },
+        {
+          "rank": 3,
+          "frame": "6",
+          "name": "3467森　　　弘行",
+          "time": "1'54\"0"
+        },
+        {
+          "rank": 4,
+          "frame": "5",
+          "name": "5237永松　　良教",
+          "time": "1'54\"5"
+        },
+        {
+          "rank": 5,
+          "frame": "3",
+          "name": "3722西村　　秀樹",
+          "time": "1'56\"2"
+        },
+        {
+          "rank": 6,
+          "frame": "2",
+          "name": "4203小倉　　康典",
+          "time": "2'01\"2"
+        },
+        {
+          "rank": 1,
+          "frame": "¥100",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "4-1-6",
+      "trifecta_odds": 18250,
+      "trifecta_popularity": 29,
+      "trick": "まくり"
+    },
+    "odds_3t": [
+      {
+        "combo": "1-2-4",
+        "odds": 6.4
+      },
+      {
+        "combo": "1-2-3",
+        "odds": 6.8
+      },
+      {
+        "combo": "1-3-4",
+        "odds": 8.2
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 8.3
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 10.3
+      },
+      {
+        "combo": "1-3-5",
+        "odds": 12.5
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 12.7
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 16.4
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 19.7
+      },
+      {
+        "combo": "1-5-3",
+        "odds": 28.5
+      },
+      {
+        "combo": "1-4-6",
+        "odds": 29.6
+      },
+      {
+        "combo": "1-5-4",
+        "odds": 31.4
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 32.8
+      },
+      {
+        "combo": "1-5-2",
+        "odds": 33.0
+      },
+      {
+        "combo": "1-2-6",
+        "odds": 37.3
+      },
+      {
+        "combo": "1-5-6",
+        "odds": 61.9
+      },
+      {
+        "combo": "1-6-4",
+        "odds": 91.0
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 103.5
+      },
+      {
+        "combo": "1-6-3",
+        "odds": 108.2
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 110.6
+      },
+      {
+        "combo": "1-6-2",
+        "odds": 122.1
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 125.3
+      },
+      {
+        "combo": "1-6-5",
+        "odds": 129.9
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 134.1
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 134.9
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 136.9
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 137.8
+      },
+      {
+        "combo": "4-1-3",
+        "odds": 159.8
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 182.5
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 186.8
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 231.0
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 262.4
+      },
+      {
+        "combo": "4-5-1",
+        "odds": 265.8
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 296.3
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 302.6
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 309.7
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 310.0
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 317.5
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 320.2
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 349.3
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 361.3
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 367.8
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 368.2
+      },
+      {
+        "combo": "5-4-1",
+        "odds": 368.2
+      },
+      {
+        "combo": "3-5-1",
+        "odds": 441.3
+      },
+      {
+        "combo": "4-5-6",
+        "odds": 451.0
+      },
+      {
+        "combo": "4-6-1",
+        "odds": 516.7
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 569.3
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 592.1
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 600.8
+      },
+      {
+        "combo": "3-4-5",
+        "odds": 612.8
+      },
+      {
+        "combo": "5-4-6",
+        "odds": 669.5
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 680.6
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 693.4
+      },
+      {
+        "combo": "4-5-2",
+        "odds": 704.0
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 727.6
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 730.5
+      },
+      {
+        "combo": "4-6-5",
+        "odds": 736.4
+      },
+      {
+        "combo": "3-4-6",
+        "odds": 743.8
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 754.4
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 763.8
+      },
+      {
+        "combo": "2-5-1",
+        "odds": 786.6
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 793.4
+      },
+      {
+        "combo": "4-5-3",
+        "odds": 819.8
+      },
+      {
+        "combo": "5-6-1",
+        "odds": 827.2
+      },
+      {
+        "combo": "4-6-2",
+        "odds": 895.4
+      },
+      {
+        "combo": "4-3-5",
+        "odds": 915.4
+      },
+      {
+        "combo": "3-5-4",
+        "odds": 950.8
+      },
+      {
+        "combo": "4-3-6",
+        "odds": 1021.0
+      },
+      {
+        "combo": "3-5-2",
+        "odds": 1021.0
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 1036.0
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 1054.0
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 1098.0
+      },
+      {
+        "combo": "4-6-3",
+        "odds": 1098.0
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 1131.0
+      },
+      {
+        "combo": "3-5-6",
+        "odds": 1131.0
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 1135.0
+      },
+      {
+        "combo": "5-4-2",
+        "odds": 1217.0
+      },
+      {
+        "combo": "2-6-1",
+        "odds": 1217.0
+      },
+      {
+        "combo": "5-4-3",
+        "odds": 1242.0
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 1254.0
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 1294.0
+      },
+      {
+        "combo": "3-6-1",
+        "odds": 1331.0
+      },
+      {
+        "combo": "3-6-4",
+        "odds": 1341.0
+      },
+      {
+        "combo": "2-4-6",
+        "odds": 1366.0
+      },
+      {
+        "combo": "6-4-1",
+        "odds": 1402.0
+      },
+      {
+        "combo": "5-6-4",
+        "odds": 1413.0
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 1458.0
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 1475.0
+      },
+      {
+        "combo": "6-5-1",
+        "odds": 1512.0
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 1583.0
+      },
+      {
+        "combo": "5-3-4",
+        "odds": 1732.0
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 1790.0
+      },
+      {
+        "combo": "2-5-3",
+        "odds": 1835.0
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 1863.0
+      },
+      {
+        "combo": "5-6-3",
+        "odds": 1863.0
+      },
+      {
+        "combo": "3-6-5",
+        "odds": 1901.0
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 1931.0
+      },
+      {
+        "combo": "5-6-2",
+        "odds": 1972.0
+      },
+      {
+        "combo": "5-3-6",
+        "odds": 1994.0
+      },
+      {
+        "combo": "2-5-4",
+        "odds": 2027.0
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 2108.0
+      },
+      {
+        "combo": "2-6-3",
+        "odds": 2157.0
+      },
+      {
+        "combo": "2-6-4",
+        "odds": 2222.0
+      },
+      {
+        "combo": "6-4-5",
+        "odds": 2249.0
+      },
+      {
+        "combo": "2-5-6",
+        "odds": 2335.0
+      },
+      {
+        "combo": "6-5-4",
+        "odds": 2380.0
+      },
+      {
+        "combo": "3-6-2",
+        "odds": 2427.0
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 2459.0
+      },
+      {
+        "combo": "6-4-2",
+        "odds": 2753.0
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 2773.0
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 2816.0
+      },
+      {
+        "combo": "6-3-5",
+        "odds": 2882.0
+      },
+      {
+        "combo": "2-6-5",
+        "odds": 2951.0
+      },
+      {
+        "combo": "6-4-3",
+        "odds": 2999.0
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 3024.0
+      },
+      {
+        "combo": "6-3-4",
+        "odds": 3074.0
+      },
+      {
+        "combo": "6-5-3",
+        "odds": 3236.0
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 4054.0
+      },
+      {
+        "combo": "6-5-2",
+        "odds": 4289.0
+      }
+    ],
+    "id": "kiryu_01_20250512_R6"
+  },
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 7,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 4816,
+        "name": "村松 修二 広島/広島",
+        "class": "A2",
+        "age": 34,
+        "weight": 55.6,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.86,
+          "2ren_rate": 45.16,
+          "3ren_rate": 59.14
+        },
+        "local": {
+          "win_rate": 4.6,
+          "2ren_rate": 20.0,
+          "3ren_rate": 50.0
+        },
+        "motor": {
+          "no": 15,
+          "2ren_rate": 24.49,
+          "3ren_rate": 42.86
+        },
+        "boat_no": {
+          "no": 22,
+          "2ren_rate": 21.25,
+          "3ren_rate": 38.75
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 4957,
+        "name": "竹之内 極 福岡/鹿児島",
+        "class": "B1",
+        "age": 29,
+        "weight": 54.3,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.32,
+          "2ren_rate": 33.91,
+          "3ren_rate": 53.91
+        },
+        "local": {
+          "win_rate": 3.5,
+          "2ren_rate": 10.0,
+          "3ren_rate": 30.0
+        },
+        "motor": {
+          "no": 60,
+          "2ren_rate": 30.26,
+          "3ren_rate": 50.0
+        },
+        "boat_no": {
+          "no": 52,
+          "2ren_rate": 39.56,
+          "3ren_rate": 57.14
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 4175,
+        "name": "川尻 泰輔 埼玉/埼玉",
+        "class": "A2",
+        "age": 42,
+        "weight": 55.8,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.02,
+          "2ren_rate": 30.08,
+          "3ren_rate": 52.03
+        },
+        "local": {
+          "win_rate": 5.13,
+          "2ren_rate": 41.03,
+          "3ren_rate": 51.28
+        },
+        "motor": {
+          "no": 67,
+          "2ren_rate": 31.58,
+          "3ren_rate": 43.86
+        },
+        "boat_no": {
+          "no": 64,
+          "2ren_rate": 23.53,
+          "3ren_rate": 36.76
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 4461,
+        "name": "安田 吉宏 三重/岐阜",
+        "class": "B1",
+        "age": 39,
+        "weight": 57.9,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.1,
+          "2ren_rate": 18.18,
+          "3ren_rate": 35.06
+        },
+        "local": {
+          "win_rate": 0.0,
+          "2ren_rate": 0.0,
+          "3ren_rate": 0.0
+        },
+        "motor": {
+          "no": 26,
+          "2ren_rate": 32.43,
+          "3ren_rate": 50.0
+        },
+        "boat_no": {
+          "no": 39,
+          "2ren_rate": 20.0,
+          "3ren_rate": 37.33
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 5128,
+        "name": "坪井 爽佑 三重/三重",
+        "class": "B2",
+        "age": 28,
+        "weight": 56.2,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 3.56,
+          "2ren_rate": 20.59,
+          "3ren_rate": 26.47
+        },
+        "local": {
+          "win_rate": 3.05,
+          "2ren_rate": 15.79,
+          "3ren_rate": 15.79
+        },
+        "motor": {
+          "no": 21,
+          "2ren_rate": 24.07,
+          "3ren_rate": 44.44
+        },
+        "boat_no": {
+          "no": 66,
+          "2ren_rate": 17.95,
+          "3ren_rate": 29.49
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 4592,
+        "name": "小林 孝弘 山口/山口",
+        "class": "B1",
+        "age": 44,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.41,
+          "2ren_rate": 25.3,
+          "3ren_rate": 45.78
+        },
+        "local": {
+          "win_rate": 4.22,
+          "2ren_rate": 16.67,
+          "3ren_rate": 33.33
+        },
+        "motor": {
+          "no": 38,
+          "2ren_rate": 45.31,
+          "3ren_rate": 65.63
+        },
+        "boat_no": {
+          "no": 36,
+          "2ren_rate": 34.41,
+          "3ren_rate": 47.31
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "1",
+          "name": "4816村松　　修二",
+          "time": "1'50\"2"
+        },
+        {
+          "rank": 2,
+          "frame": "4",
+          "name": "4461安田　　吉宏",
+          "time": "1'51\"6"
+        },
+        {
+          "rank": 3,
+          "frame": "6",
+          "name": "4592小林　　孝弘",
+          "time": "1'53\"3"
+        },
+        {
+          "rank": 4,
+          "frame": "3",
+          "name": "4175川尻　　泰輔",
+          "time": "1'53\"4"
+        },
+        {
+          "rank": 5,
+          "frame": "2",
+          "name": "4957竹之内　　極",
+          "time": "1'54\"1"
+        },
+        {
+          "rank": 6,
+          "frame": "5",
+          "name": "5128坪井　　爽佑",
+          "time": "1'57\"9"
+        },
+        {
+          "rank": 4,
+          "frame": "¥250",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "1-4-6",
+      "trifecta_odds": 5140,
+      "trifecta_popularity": 17,
+      "trick": "逃げ"
+    },
+    "odds_3t": [
+      {
+        "combo": "1-2-3",
+        "odds": 6.0
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 6.4
+      },
+      {
+        "combo": "1-3-4",
+        "odds": 9.3
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 14.3
+      },
+      {
+        "combo": "1-2-4",
+        "odds": 14.5
+      },
+      {
+        "combo": "1-3-5",
+        "odds": 18.8
+      },
+      {
+        "combo": "1-2-6",
+        "odds": 19.3
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 27.7
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 28.3
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 28.6
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 29.4
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 32.2
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 39.3
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 43.9
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 49.2
+      },
+      {
+        "combo": "1-5-3",
+        "odds": 51.3
+      },
+      {
+        "combo": "1-4-6",
+        "odds": 51.4
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 58.8
+      },
+      {
+        "combo": "1-6-3",
+        "odds": 59.2
+      },
+      {
+        "combo": "1-5-2",
+        "odds": 63.1
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 66.4
+      },
+      {
+        "combo": "1-6-2",
+        "odds": 69.4
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 70.7
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 76.0
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 83.4
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 92.2
+      },
+      {
+        "combo": "1-5-6",
+        "odds": 97.3
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 102.5
+      },
+      {
+        "combo": "1-6-4",
+        "odds": 109.4
+      },
+      {
+        "combo": "1-5-4",
+        "odds": 119.9
+      },
+      {
+        "combo": "4-1-3",
+        "odds": 139.4
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 145.0
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 158.0
+      },
+      {
+        "combo": "3-6-1",
+        "odds": 158.5
+      },
+      {
+        "combo": "1-6-5",
+        "odds": 159.4
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 170.2
+      },
+      {
+        "combo": "3-4-6",
+        "odds": 170.7
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 192.7
+      },
+      {
+        "combo": "3-5-1",
+        "odds": 193.7
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 203.9
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 207.8
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 212.8
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 231.5
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 233.2
+      },
+      {
+        "combo": "3-4-5",
+        "odds": 241.8
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 247.1
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 272.2
+      },
+      {
+        "combo": "3-6-4",
+        "odds": 274.8
+      },
+      {
+        "combo": "3-5-6",
+        "odds": 282.7
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 283.4
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 287.8
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 302.4
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 304.7
+      },
+      {
+        "combo": "4-5-1",
+        "odds": 309.5
+      },
+      {
+        "combo": "3-5-4",
+        "odds": 337.6
+      },
+      {
+        "combo": "3-6-2",
+        "odds": 337.6
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 352.7
+      },
+      {
+        "combo": "4-5-6",
+        "odds": 358.3
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 364.9
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 367.5
+      },
+      {
+        "combo": "2-6-1",
+        "odds": 371.4
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 376.7
+      },
+      {
+        "combo": "4-3-6",
+        "odds": 380.3
+      },
+      {
+        "combo": "3-6-5",
+        "odds": 382.1
+      },
+      {
+        "combo": "3-5-2",
+        "odds": 398.5
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 406.7
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 409.4
+      },
+      {
+        "combo": "4-6-1",
+        "odds": 412.6
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 426.5
+      },
+      {
+        "combo": "2-5-1",
+        "odds": 442.6
+      },
+      {
+        "combo": "2-4-6",
+        "odds": 456.7
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 457.4
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 462.7
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 486.2
+      },
+      {
+        "combo": "4-5-3",
+        "odds": 498.5
+      },
+      {
+        "combo": "4-5-2",
+        "odds": 534.8
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 568.4
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 572.6
+      },
+      {
+        "combo": "2-6-3",
+        "odds": 581.0
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 611.3
+      },
+      {
+        "combo": "4-6-3",
+        "odds": 612.5
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 662.6
+      },
+      {
+        "combo": "5-6-1",
+        "odds": 684.1
+      },
+      {
+        "combo": "4-6-2",
+        "odds": 697.7
+      },
+      {
+        "combo": "4-6-5",
+        "odds": 707.1
+      },
+      {
+        "combo": "4-3-5",
+        "odds": 716.7
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 726.6
+      },
+      {
+        "combo": "5-3-6",
+        "odds": 736.7
+      },
+      {
+        "combo": "2-5-3",
+        "odds": 745.4
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 756.1
+      },
+      {
+        "combo": "6-3-4",
+        "odds": 784.3
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 788.2
+      },
+      {
+        "combo": "2-6-4",
+        "odds": 790.1
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 794.1
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 829.5
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 831.7
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 882.8
+      },
+      {
+        "combo": "2-5-6",
+        "odds": 882.8
+      },
+      {
+        "combo": "5-4-1",
+        "odds": 903.0
+      },
+      {
+        "combo": "6-5-1",
+        "odds": 908.2
+      },
+      {
+        "combo": "2-6-5",
+        "odds": 990.8
+      },
+      {
+        "combo": "5-6-3",
+        "odds": 1016.0
+      },
+      {
+        "combo": "6-4-1",
+        "odds": 1022.0
+      },
+      {
+        "combo": "6-3-5",
+        "odds": 1057.0
+      },
+      {
+        "combo": "6-4-3",
+        "odds": 1075.0
+      },
+      {
+        "combo": "5-4-6",
+        "odds": 1086.0
+      },
+      {
+        "combo": "2-5-4",
+        "odds": 1089.0
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 1116.0
+      },
+      {
+        "combo": "5-3-4",
+        "odds": 1116.0
+      },
+      {
+        "combo": "5-6-2",
+        "odds": 1116.0
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 1264.0
+      },
+      {
+        "combo": "5-4-3",
+        "odds": 1279.0
+      },
+      {
+        "combo": "5-6-4",
+        "odds": 1350.0
+      },
+      {
+        "combo": "6-5-3",
+        "odds": 1350.0
+      },
+      {
+        "combo": "6-5-4",
+        "odds": 1398.0
+      },
+      {
+        "combo": "5-4-2",
+        "odds": 1404.0
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 1436.0
+      },
+      {
+        "combo": "6-5-2",
+        "odds": 1519.0
+      },
+      {
+        "combo": "6-4-2",
+        "odds": 1588.0
+      },
+      {
+        "combo": "6-4-5",
+        "odds": 1663.0
+      }
+    ],
+    "id": "kiryu_01_20250512_R7"
+  },
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 8,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 4466,
+        "name": "南 佑典 三重/三重",
+        "class": "A2",
+        "age": 38,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.65,
+          "2ren_rate": 36.97,
+          "3ren_rate": 58.82
+        },
+        "local": {
+          "win_rate": 5.11,
+          "2ren_rate": 31.58,
+          "3ren_rate": 52.63
+        },
+        "motor": {
+          "no": 61,
+          "2ren_rate": 28.57,
+          "3ren_rate": 42.86
+        },
+        "boat_no": {
+          "no": 71,
+          "2ren_rate": 15.07,
+          "3ren_rate": 31.51
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 4113,
+        "name": "木村 浩士 群馬/群馬",
+        "class": "B1",
+        "age": 44,
+        "weight": 54.3,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.6,
+          "2ren_rate": 25.69,
+          "3ren_rate": 41.28
+        },
+        "local": {
+          "win_rate": 4.93,
+          "2ren_rate": 30.59,
+          "3ren_rate": 45.88
+        },
+        "motor": {
+          "no": 63,
+          "2ren_rate": 26.98,
+          "3ren_rate": 42.86
+        },
+        "boat_no": {
+          "no": 16,
+          "2ren_rate": 21.74,
+          "3ren_rate": 43.48
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 4697,
+        "name": "國弘 翔平 福岡/福岡",
+        "class": "B1",
+        "age": 38,
+        "weight": 50.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.18,
+          "2ren_rate": 21.21,
+          "3ren_rate": 35.35
+        },
+        "local": {
+          "win_rate": 4.38,
+          "2ren_rate": 18.75,
+          "3ren_rate": 37.5
+        },
+        "motor": {
+          "no": 59,
+          "2ren_rate": 30.0,
+          "3ren_rate": 48.57
+        },
+        "boat_no": {
+          "no": 63,
+          "2ren_rate": 22.78,
+          "3ren_rate": 44.3
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 4111,
+        "name": "奥田 誠 広島/広島",
+        "class": "B1",
+        "age": 44,
+        "weight": 54.9,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.09,
+          "2ren_rate": 28.07,
+          "3ren_rate": 50.0
+        },
+        "local": {
+          "win_rate": 4.37,
+          "2ren_rate": 14.81,
+          "3ren_rate": 44.44
+        },
+        "motor": {
+          "no": 20,
+          "2ren_rate": 49.33,
+          "3ren_rate": 61.33
+        },
+        "boat_no": {
+          "no": 24,
+          "2ren_rate": 40.45,
+          "3ren_rate": 57.3
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 5010,
+        "name": "宇留田 翔平 三重/三重",
+        "class": "A2",
+        "age": 28,
+        "weight": 52.9,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.49,
+          "2ren_rate": 37.07,
+          "3ren_rate": 50.0
+        },
+        "local": {
+          "win_rate": 5.15,
+          "2ren_rate": 38.24,
+          "3ren_rate": 47.06
+        },
+        "motor": {
+          "no": 24,
+          "2ren_rate": 16.67,
+          "3ren_rate": 23.81
+        },
+        "boat_no": {
+          "no": 33,
+          "2ren_rate": 27.71,
+          "3ren_rate": 39.76
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 3313,
+        "name": "本吉 正樹 東京/東京",
+        "class": "B1",
+        "age": 59,
+        "weight": 53.8,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 3.73,
+          "2ren_rate": 12.86,
+          "3ren_rate": 27.14
+        },
+        "local": {
+          "win_rate": 4.59,
+          "2ren_rate": 23.53,
+          "3ren_rate": 35.29
+        },
+        "motor": {
+          "no": 22,
+          "2ren_rate": 16.67,
+          "3ren_rate": 31.48
+        },
+        "boat_no": {
+          "no": 55,
+          "2ren_rate": 37.36,
+          "3ren_rate": 56.04
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "4",
+          "name": "4111奥田　　　誠",
+          "time": "1'50\"0"
+        },
+        {
+          "rank": 2,
+          "frame": "3",
+          "name": "4697國弘　　翔平",
+          "time": "1'51\"9"
+        },
+        {
+          "rank": 3,
+          "frame": "5",
+          "name": "5010宇留田　翔平",
+          "time": "1'53\"3"
+        },
+        {
+          "rank": 4,
+          "frame": "6",
+          "name": "3313本吉　　正樹",
+          "time": "1'54\"4"
+        },
+        {
+          "rank": 5,
+          "frame": "1",
+          "name": "4466南　　　佑典",
+          "time": "1'54\"5"
+        },
+        {
+          "rank": 6,
+          "frame": "2",
+          "name": "4113木村　　浩士",
+          "time": "1'56\"9"
+        },
+        {
+          "rank": 3,
+          "frame": "¥240",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "4-3-5",
+      "trifecta_odds": 12500,
+      "trifecta_popularity": 42,
+      "trick": "まくり差し"
+    },
+    "odds_3t": [
+      {
+        "combo": "1-3-5",
+        "odds": 11.0
+      },
+      {
+        "combo": "1-5-3",
+        "odds": 14.1
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 16.6
+      },
+      {
+        "combo": "1-2-3",
+        "odds": 16.9
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 16.9
+      },
+      {
+        "combo": "1-3-4",
+        "odds": 17.5
+      },
+      {
+        "combo": "1-2-4",
+        "odds": 18.8
+      },
+      {
+        "combo": "1-5-2",
+        "odds": 18.9
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 19.9
+      },
+      {
+        "combo": "1-5-4",
+        "odds": 21.1
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 25.2
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 27.2
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 32.6
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 37.4
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 41.3
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 46.0
+      },
+      {
+        "combo": "3-5-1",
+        "odds": 46.1
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 47.8
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 54.8
+      },
+      {
+        "combo": "4-5-1",
+        "odds": 55.4
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 65.8
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 67.7
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 69.1
+      },
+      {
+        "combo": "5-4-1",
+        "odds": 70.1
+      },
+      {
+        "combo": "3-4-5",
+        "odds": 72.1
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 72.5
+      },
+      {
+        "combo": "4-1-3",
+        "odds": 73.7
+      },
+      {
+        "combo": "3-5-4",
+        "odds": 74.7
+      },
+      {
+        "combo": "1-5-6",
+        "odds": 79.6
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 80.8
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 83.9
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 84.0
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 87.1
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 100.4
+      },
+      {
+        "combo": "3-5-2",
+        "odds": 100.9
+      },
+      {
+        "combo": "4-5-2",
+        "odds": 106.0
+      },
+      {
+        "combo": "4-5-3",
+        "odds": 106.8
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 107.9
+      },
+      {
+        "combo": "5-3-4",
+        "odds": 116.7
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 119.9
+      },
+      {
+        "combo": "5-4-2",
+        "odds": 123.2
+      },
+      {
+        "combo": "4-3-5",
+        "odds": 125.0
+      },
+      {
+        "combo": "2-5-1",
+        "odds": 125.2
+      },
+      {
+        "combo": "1-4-6",
+        "odds": 127.3
+      },
+      {
+        "combo": "5-4-3",
+        "odds": 128.1
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 131.8
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 143.7
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 145.5
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 148.2
+      },
+      {
+        "combo": "1-2-6",
+        "odds": 153.9
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 155.1
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 163.6
+      },
+      {
+        "combo": "4-5-6",
+        "odds": 165.9
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 184.1
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 185.1
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 185.5
+      },
+      {
+        "combo": "3-5-6",
+        "odds": 186.6
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 189.7
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 191.6
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 198.9
+      },
+      {
+        "combo": "5-4-6",
+        "odds": 206.1
+      },
+      {
+        "combo": "2-5-3",
+        "odds": 211.7
+      },
+      {
+        "combo": "5-3-6",
+        "odds": 220.4
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 222.6
+      },
+      {
+        "combo": "5-6-1",
+        "odds": 248.0
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 255.5
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 264.8
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 270.8
+      },
+      {
+        "combo": "1-6-5",
+        "odds": 282.1
+      },
+      {
+        "combo": "3-4-6",
+        "odds": 289.3
+      },
+      {
+        "combo": "2-5-4",
+        "odds": 296.9
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 299.7
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 313.3
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 328.0
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 369.9
+      },
+      {
+        "combo": "5-6-3",
+        "odds": 372.4
+      },
+      {
+        "combo": "4-3-6",
+        "odds": 373.5
+      },
+      {
+        "combo": "5-6-2",
+        "odds": 375.4
+      },
+      {
+        "combo": "1-6-4",
+        "odds": 383.2
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 388.6
+      },
+      {
+        "combo": "5-6-4",
+        "odds": 395.8
+      },
+      {
+        "combo": "1-6-2",
+        "odds": 441.6
+      },
+      {
+        "combo": "4-6-1",
+        "odds": 462.3
+      },
+      {
+        "combo": "1-6-3",
+        "odds": 475.5
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 544.0
+      },
+      {
+        "combo": "3-6-5",
+        "odds": 554.1
+      },
+      {
+        "combo": "4-6-5",
+        "odds": 588.0
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 637.6
+      },
+      {
+        "combo": "2-5-6",
+        "odds": 659.5
+      },
+      {
+        "combo": "4-6-2",
+        "odds": 846.5
+      },
+      {
+        "combo": "4-6-3",
+        "odds": 857.8
+      },
+      {
+        "combo": "3-6-4",
+        "odds": 891.5
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 902.0
+      },
+      {
+        "combo": "3-6-1",
+        "odds": 962.9
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 1024.0
+      },
+      {
+        "combo": "2-4-6",
+        "odds": 1032.0
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 1153.0
+      },
+      {
+        "combo": "2-6-1",
+        "odds": 1153.0
+      },
+      {
+        "combo": "6-5-1",
+        "odds": 1238.0
+      },
+      {
+        "combo": "6-4-1",
+        "odds": 1254.0
+      },
+      {
+        "combo": "3-6-2",
+        "odds": 1421.0
+      },
+      {
+        "combo": "2-6-3",
+        "odds": 1442.0
+      },
+      {
+        "combo": "2-6-5",
+        "odds": 1528.0
+      },
+      {
+        "combo": "6-5-4",
+        "odds": 1625.0
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 1734.0
+      },
+      {
+        "combo": "6-5-3",
+        "odds": 1897.0
+      },
+      {
+        "combo": "2-6-4",
+        "odds": 1906.0
+      },
+      {
+        "combo": "6-4-5",
+        "odds": 1945.0
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 1955.0
+      },
+      {
+        "combo": "6-5-2",
+        "odds": 2151.0
+      },
+      {
+        "combo": "6-3-5",
+        "odds": 2252.0
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 2656.0
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 2940.0
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 3009.0
+      },
+      {
+        "combo": "6-3-4",
+        "odds": 3056.0
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 3157.0
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 3264.0
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 3501.0
+      },
+      {
+        "combo": "6-4-2",
+        "odds": 3501.0
+      },
+      {
+        "combo": "6-4-3",
+        "odds": 3566.0
+      }
+    ],
+    "id": "kiryu_01_20250512_R8"
+  },
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 9,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 4939,
+        "name": "宮之原 輝紀 東京/東京",
+        "class": "A1",
+        "age": 27,
+        "weight": 52.1,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 7.01,
+          "2ren_rate": 56.25,
+          "3ren_rate": 69.79
+        },
+        "local": {
+          "win_rate": 7.21,
+          "2ren_rate": 57.89,
+          "3ren_rate": 73.68
+        },
+        "motor": {
+          "no": 70,
+          "2ren_rate": 33.7,
+          "3ren_rate": 51.09
+        },
+        "boat_no": {
+          "no": 60,
+          "2ren_rate": 23.61,
+          "3ren_rate": 40.28
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 5015,
+        "name": "高橋 竜矢 広島/広島",
+        "class": "A1",
+        "age": 27,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.6,
+          "2ren_rate": 49.47,
+          "3ren_rate": 69.47
+        },
+        "local": {
+          "win_rate": 5.71,
+          "2ren_rate": 35.29,
+          "3ren_rate": 52.94
+        },
+        "motor": {
+          "no": 50,
+          "2ren_rate": 27.54,
+          "3ren_rate": 43.48
+        },
+        "boat_no": {
+          "no": 44,
+          "2ren_rate": 26.92,
+          "3ren_rate": 46.15
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 4066,
+        "name": "東本 勝利 三重/三重",
+        "class": "A1",
+        "age": 45,
+        "weight": 53.2,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.56,
+          "2ren_rate": 44.72,
+          "3ren_rate": 74.8
+        },
+        "local": {
+          "win_rate": 5.84,
+          "2ren_rate": 26.32,
+          "3ren_rate": 63.16
+        },
+        "motor": {
+          "no": 56,
+          "2ren_rate": 40.43,
+          "3ren_rate": 57.45
+        },
+        "boat_no": {
+          "no": 68,
+          "2ren_rate": 34.88,
+          "3ren_rate": 53.49
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 4471,
+        "name": "新田 泰章 広島/広島",
+        "class": "A2",
+        "age": 38,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.45,
+          "2ren_rate": 45.13,
+          "3ren_rate": 65.49
+        },
+        "local": {
+          "win_rate": 6.05,
+          "2ren_rate": 26.32,
+          "3ren_rate": 63.16
+        },
+        "motor": {
+          "no": 29,
+          "2ren_rate": 39.78,
+          "3ren_rate": 53.76
+        },
+        "boat_no": {
+          "no": 40,
+          "2ren_rate": 39.77,
+          "3ren_rate": 57.95
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 3385,
+        "name": "渡邉 睦広 東京/神奈川",
+        "class": "A2",
+        "age": 56,
+        "weight": 51.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.28,
+          "2ren_rate": 31.3,
+          "3ren_rate": 52.17
+        },
+        "local": {
+          "win_rate": 5.85,
+          "2ren_rate": 25.0,
+          "3ren_rate": 60.0
+        },
+        "motor": {
+          "no": 48,
+          "2ren_rate": 25.33,
+          "3ren_rate": 44.0
+        },
+        "boat_no": {
+          "no": 26,
+          "2ren_rate": 37.08,
+          "3ren_rate": 53.93
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 4215,
+        "name": "吉島 祥之 愛知/愛知",
+        "class": "A2",
+        "age": 40,
+        "weight": 54.3,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.47,
+          "2ren_rate": 34.91,
+          "3ren_rate": 52.83
+        },
+        "local": {
+          "win_rate": 6.19,
+          "2ren_rate": 43.75,
+          "3ren_rate": 50.0
+        },
+        "motor": {
+          "no": 57,
+          "2ren_rate": 19.51,
+          "3ren_rate": 29.27
+        },
+        "boat_no": {
+          "no": 65,
+          "2ren_rate": 32.58,
+          "3ren_rate": 44.94
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "1",
+          "name": "4939宮之原　輝紀",
+          "time": "1'48\"7"
+        },
+        {
+          "rank": 2,
+          "frame": "2",
+          "name": "5015高橋　　竜矢",
+          "time": "1'50\"4"
+        },
+        {
+          "rank": 3,
+          "frame": "4",
+          "name": "4471新田　　泰章",
+          "time": "1'52\"0"
+        },
+        {
+          "rank": 4,
+          "frame": "3",
+          "name": "4066東本　　勝利",
+          "time": "1'53\"3"
+        },
+        {
+          "rank": 5,
+          "frame": "6",
+          "name": "4215吉島　　祥之",
+          "time": "1'54\"2"
+        },
+        {
+          "rank": 6,
+          "frame": "5",
+          "name": "3385渡邉　　睦広",
+          "time": "1'55\"0"
+        },
+        {
+          "rank": 2,
+          "frame": "¥170",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "1-2-4",
+      "trifecta_odds": 580,
+      "trifecta_popularity": 1,
+      "trick": "逃げ"
+    },
+    "odds_3t": [
+      {
+        "combo": "1-2-4",
+        "odds": 5.8
+      },
+      {
+        "combo": "1-2-3",
+        "odds": 6.0
+      },
+      {
+        "combo": "1-3-4",
+        "odds": 9.1
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 9.4
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 11.0
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 12.5
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 18.9
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 20.9
+      },
+      {
+        "combo": "1-3-5",
+        "odds": 22.2
+      },
+      {
+        "combo": "1-2-6",
+        "odds": 29.7
+      },
+      {
+        "combo": "1-4-6",
+        "odds": 30.7
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 33.5
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 49.4
+      },
+      {
+        "combo": "1-5-2",
+        "odds": 53.2
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 53.4
+      },
+      {
+        "combo": "1-5-3",
+        "odds": 59.8
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 61.6
+      },
+      {
+        "combo": "1-5-4",
+        "odds": 65.9
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 69.9
+      },
+      {
+        "combo": "1-5-6",
+        "odds": 90.4
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 92.3
+      },
+      {
+        "combo": "1-6-2",
+        "odds": 106.2
+      },
+      {
+        "combo": "4-1-3",
+        "odds": 107.8
+      },
+      {
+        "combo": "1-6-4",
+        "odds": 108.0
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 119.0
+      },
+      {
+        "combo": "1-6-3",
+        "odds": 121.2
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 132.5
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 139.6
+      },
+      {
+        "combo": "1-6-5",
+        "odds": 141.3
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 142.6
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 143.3
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 160.3
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 170.8
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 185.8
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 200.0
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 213.9
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 221.2
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 224.8
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 243.0
+      },
+      {
+        "combo": "4-5-1",
+        "odds": 251.5
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 253.3
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 255.0
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 339.1
+      },
+      {
+        "combo": "3-4-5",
+        "odds": 344.7
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 347.8
+      },
+      {
+        "combo": "4-5-6",
+        "odds": 360.6
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 362.0
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 397.5
+      },
+      {
+        "combo": "4-3-5",
+        "odds": 401.2
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 410.5
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 434.0
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 439.6
+      },
+      {
+        "combo": "4-5-2",
+        "odds": 450.8
+      },
+      {
+        "combo": "4-6-1",
+        "odds": 458.6
+      },
+      {
+        "combo": "4-6-5",
+        "odds": 496.7
+      },
+      {
+        "combo": "3-4-6",
+        "odds": 506.2
+      },
+      {
+        "combo": "3-5-1",
+        "odds": 508.9
+      },
+      {
+        "combo": "4-5-3",
+        "odds": 521.1
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 535.1
+      },
+      {
+        "combo": "2-5-1",
+        "odds": 564.8
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 567.5
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 573.0
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 600.3
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 607.2
+      },
+      {
+        "combo": "4-3-6",
+        "odds": 607.2
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 618.2
+      },
+      {
+        "combo": "5-4-1",
+        "odds": 647.5
+      },
+      {
+        "combo": "3-5-4",
+        "odds": 680.7
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 706.9
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 714.3
+      },
+      {
+        "combo": "2-4-6",
+        "odds": 724.0
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 793.8
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 799.1
+      },
+      {
+        "combo": "4-6-2",
+        "odds": 807.2
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 847.3
+      },
+      {
+        "combo": "3-5-2",
+        "odds": 847.3
+      },
+      {
+        "combo": "2-6-1",
+        "odds": 875.2
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 880.0
+      },
+      {
+        "combo": "5-4-6",
+        "odds": 884.9
+      },
+      {
+        "combo": "4-6-3",
+        "odds": 950.0
+      },
+      {
+        "combo": "3-6-1",
+        "odds": 1003.0
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 1006.0
+      },
+      {
+        "combo": "3-5-6",
+        "odds": 1038.0
+      },
+      {
+        "combo": "6-4-1",
+        "odds": 1069.0
+      },
+      {
+        "combo": "2-5-4",
+        "odds": 1081.0
+      },
+      {
+        "combo": "2-5-3",
+        "odds": 1086.0
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 1124.0
+      },
+      {
+        "combo": "5-4-2",
+        "odds": 1132.0
+      },
+      {
+        "combo": "3-6-4",
+        "odds": 1135.0
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 1137.0
+      },
+      {
+        "combo": "5-4-3",
+        "odds": 1295.0
+      },
+      {
+        "combo": "5-6-1",
+        "odds": 1305.0
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 1373.0
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 1377.0
+      },
+      {
+        "combo": "2-5-6",
+        "odds": 1385.0
+      },
+      {
+        "combo": "5-6-4",
+        "odds": 1385.0
+      },
+      {
+        "combo": "6-3-4",
+        "odds": 1405.0
+      },
+      {
+        "combo": "2-6-3",
+        "odds": 1422.0
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 1484.0
+      },
+      {
+        "combo": "2-6-4",
+        "odds": 1512.0
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 1521.0
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 1571.0
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 1582.0
+      },
+      {
+        "combo": "3-6-2",
+        "odds": 1598.0
+      },
+      {
+        "combo": "5-3-4",
+        "odds": 1642.0
+      },
+      {
+        "combo": "6-4-5",
+        "odds": 1719.0
+      },
+      {
+        "combo": "2-6-5",
+        "odds": 1750.0
+      },
+      {
+        "combo": "3-6-5",
+        "odds": 1756.0
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 1830.0
+      },
+      {
+        "combo": "6-5-1",
+        "odds": 1896.0
+      },
+      {
+        "combo": "6-5-4",
+        "odds": 1934.0
+      },
+      {
+        "combo": "6-4-3",
+        "odds": 1958.0
+      },
+      {
+        "combo": "5-6-2",
+        "odds": 1991.0
+      },
+      {
+        "combo": "5-3-6",
+        "odds": 2059.0
+      },
+      {
+        "combo": "6-4-2",
+        "odds": 2059.0
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 2152.0
+      },
+      {
+        "combo": "5-6-3",
+        "odds": 2264.0
+      },
+      {
+        "combo": "6-3-5",
+        "odds": 2515.0
+      },
+      {
+        "combo": "6-5-3",
+        "odds": 3043.0
+      },
+      {
+        "combo": "6-5-2",
+        "odds": 3123.0
+      }
+    ],
+    "id": "kiryu_01_20250512_R9"
+  },
+  {
+    "venue": "桐生",
+    "date": "2025-05-12",
+    "race_no": 10,
+    "title": "",
+    "grade": "一般",
+    "distance": "1800m",
+    "entries": [
+      {
+        "boat": 1,
+        "reg_no": 5216,
+        "name": "長谷川 晴哉 群馬/群馬",
+        "class": "B1",
+        "age": 25,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.21,
+          "2ren_rate": 50.0,
+          "3ren_rate": 65.96
+        },
+        "local": {
+          "win_rate": 5.51,
+          "2ren_rate": 32.38,
+          "3ren_rate": 54.29
+        },
+        "motor": {
+          "no": 12,
+          "2ren_rate": 44.19,
+          "3ren_rate": 59.3
+        },
+        "boat_no": {
+          "no": 49,
+          "2ren_rate": 19.05,
+          "3ren_rate": 28.57
+        }
+      },
+      {
+        "boat": 2,
+        "reg_no": 5022,
+        "name": "伊藤 尚汰 福岡/福岡",
+        "class": "B1",
+        "age": 30,
+        "weight": 50.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 4.43,
+          "2ren_rate": 20.78,
+          "3ren_rate": 40.26
+        },
+        "local": {
+          "win_rate": 3.43,
+          "2ren_rate": 10.71,
+          "3ren_rate": 21.43
+        },
+        "motor": {
+          "no": 54,
+          "2ren_rate": 33.78,
+          "3ren_rate": 41.89
+        },
+        "boat_no": {
+          "no": 41,
+          "2ren_rate": 32.97,
+          "3ren_rate": 49.45
+        }
+      },
+      {
+        "boat": 3,
+        "reg_no": 4233,
+        "name": "亀山 雅幸 群馬/群馬",
+        "class": "A2",
+        "age": 41,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 5.89,
+          "2ren_rate": 44.26,
+          "3ren_rate": 60.66
+        },
+        "local": {
+          "win_rate": 6.18,
+          "2ren_rate": 44.32,
+          "3ren_rate": 67.05
+        },
+        "motor": {
+          "no": 49,
+          "2ren_rate": 32.5,
+          "3ren_rate": 52.5
+        },
+        "boat_no": {
+          "no": 30,
+          "2ren_rate": 42.7,
+          "3ren_rate": 58.43
+        }
+      },
+      {
+        "boat": 4,
+        "reg_no": 5002,
+        "name": "上田 健太 愛知/愛知",
+        "class": "A2",
+        "age": 29,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 6.34,
+          "2ren_rate": 51.81,
+          "3ren_rate": 67.47
+        },
+        "local": {
+          "win_rate": 5.56,
+          "2ren_rate": 33.33,
+          "3ren_rate": 55.56
+        },
+        "motor": {
+          "no": 65,
+          "2ren_rate": 26.79,
+          "3ren_rate": 35.71
+        },
+        "boat_no": {
+          "no": 31,
+          "2ren_rate": 25.84,
+          "3ren_rate": 46.07
+        }
+      },
+      {
+        "boat": 5,
+        "reg_no": 5300,
+        "name": "横田 海人 愛知/愛知",
+        "class": "B2",
+        "age": 22,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 2.25,
+          "2ren_rate": 7.34,
+          "3ren_rate": 11.01
+        },
+        "local": {
+          "win_rate": 2.0,
+          "2ren_rate": 12.5,
+          "3ren_rate": 12.5
+        },
+        "motor": {
+          "no": 62,
+          "2ren_rate": 30.77,
+          "3ren_rate": 52.31
+        },
+        "boat_no": {
+          "no": 56,
+          "2ren_rate": 38.2,
+          "3ren_rate": 59.55
+        }
+      },
+      {
+        "boat": 6,
+        "reg_no": 4798,
+        "name": "浜先 真範 広島/広島",
+        "class": "A2",
+        "age": 32,
+        "weight": 52.0,
+        "F": 0,
+        "L": 0,
+        "avgST": 0.0,
+        "national": {
+          "win_rate": 7.2,
+          "2ren_rate": 55.12,
+          "3ren_rate": 77.17
+        },
+        "local": {
+          "win_rate": 5.22,
+          "2ren_rate": 22.22,
+          "3ren_rate": 44.44
+        },
+        "motor": {
+          "no": 42,
+          "2ren_rate": 21.88,
+          "3ren_rate": 42.19
+        },
+        "boat_no": {
+          "no": 50,
+          "2ren_rate": 27.12,
+          "3ren_rate": 44.07
+        }
+      }
+    ],
+    "result": {
+      "finish_order": [
+        {
+          "rank": 1,
+          "frame": "3",
+          "name": "4233亀山　　雅幸",
+          "time": "1'49\"0"
+        },
+        {
+          "rank": 2,
+          "frame": "6",
+          "name": "4798浜先　　真範",
+          "time": "1'51\"1"
+        },
+        {
+          "rank": 3,
+          "frame": "4",
+          "name": "5002上田　　健太",
+          "time": "1'52\"8"
+        },
+        {
+          "rank": 4,
+          "frame": "1",
+          "name": "5216長谷川　晴哉",
+          "time": "1'53\"1"
+        },
+        {
+          "rank": 5,
+          "frame": "5",
+          "name": "5300横田　　海人",
+          "time": "1'55\"1"
+        },
+        {
+          "rank": 6,
+          "frame": "2",
+          "name": "5022伊藤　　尚汰",
+          "time": "1'57\"9"
+        },
+        {
+          "rank": 6,
+          "frame": "¥210",
+          "name": "",
+          "time": ""
+        }
+      ],
+      "trifecta": "3-6-4",
+      "trifecta_odds": 7190,
+      "trifecta_popularity": 22,
+      "trick": "まくり"
+    },
+    "odds_3t": [
+      {
+        "combo": "1-3-4",
+        "odds": 7.0
+      },
+      {
+        "combo": "1-3-6",
+        "odds": 7.2
+      },
+      {
+        "combo": "1-3-2",
+        "odds": 11.8
+      },
+      {
+        "combo": "1-4-3",
+        "odds": 16.1
+      },
+      {
+        "combo": "1-2-3",
+        "odds": 17.5
+      },
+      {
+        "combo": "1-6-3",
+        "odds": 19.7
+      },
+      {
+        "combo": "1-4-6",
+        "odds": 20.4
+      },
+      {
+        "combo": "3-1-4",
+        "odds": 22.1
+      },
+      {
+        "combo": "3-1-6",
+        "odds": 23.5
+      },
+      {
+        "combo": "1-3-5",
+        "odds": 27.4
+      },
+      {
+        "combo": "1-2-4",
+        "odds": 33.3
+      },
+      {
+        "combo": "1-6-4",
+        "odds": 34.3
+      },
+      {
+        "combo": "1-2-6",
+        "odds": 36.7
+      },
+      {
+        "combo": "1-4-2",
+        "odds": 36.7
+      },
+      {
+        "combo": "3-4-6",
+        "odds": 41.5
+      },
+      {
+        "combo": "3-4-1",
+        "odds": 41.6
+      },
+      {
+        "combo": "1-6-2",
+        "odds": 47.7
+      },
+      {
+        "combo": "3-1-2",
+        "odds": 56.1
+      },
+      {
+        "combo": "3-6-1",
+        "odds": 61.4
+      },
+      {
+        "combo": "1-4-5",
+        "odds": 68.5
+      },
+      {
+        "combo": "3-1-5",
+        "odds": 68.7
+      },
+      {
+        "combo": "3-6-4",
+        "odds": 71.9
+      },
+      {
+        "combo": "4-1-3",
+        "odds": 78.0
+      },
+      {
+        "combo": "4-1-6",
+        "odds": 80.0
+      },
+      {
+        "combo": "6-1-3",
+        "odds": 86.6
+      },
+      {
+        "combo": "1-2-5",
+        "odds": 86.9
+      },
+      {
+        "combo": "1-6-5",
+        "odds": 89.9
+      },
+      {
+        "combo": "1-5-6",
+        "odds": 91.1
+      },
+      {
+        "combo": "4-3-1",
+        "odds": 92.2
+      },
+      {
+        "combo": "1-5-3",
+        "odds": 93.3
+      },
+      {
+        "combo": "4-3-6",
+        "odds": 94.0
+      },
+      {
+        "combo": "3-4-5",
+        "odds": 120.1
+      },
+      {
+        "combo": "4-6-1",
+        "odds": 123.2
+      },
+      {
+        "combo": "4-6-3",
+        "odds": 130.0
+      },
+      {
+        "combo": "6-3-1",
+        "odds": 131.7
+      },
+      {
+        "combo": "6-1-4",
+        "odds": 133.9
+      },
+      {
+        "combo": "3-4-2",
+        "odds": 135.6
+      },
+      {
+        "combo": "1-5-4",
+        "odds": 141.3
+      },
+      {
+        "combo": "1-5-2",
+        "odds": 159.1
+      },
+      {
+        "combo": "4-1-2",
+        "odds": 162.2
+      },
+      {
+        "combo": "6-3-4",
+        "odds": 162.7
+      },
+      {
+        "combo": "3-2-1",
+        "odds": 166.6
+      },
+      {
+        "combo": "6-1-2",
+        "odds": 178.6
+      },
+      {
+        "combo": "4-1-5",
+        "odds": 181.2
+      },
+      {
+        "combo": "3-5-1",
+        "odds": 188.2
+      },
+      {
+        "combo": "2-1-3",
+        "odds": 197.5
+      },
+      {
+        "combo": "3-6-2",
+        "odds": 203.9
+      },
+      {
+        "combo": "6-4-3",
+        "odds": 205.3
+      },
+      {
+        "combo": "3-6-5",
+        "odds": 216.7
+      },
+      {
+        "combo": "6-4-1",
+        "odds": 226.6
+      },
+      {
+        "combo": "3-5-6",
+        "odds": 229.2
+      },
+      {
+        "combo": "3-2-6",
+        "odds": 229.3
+      },
+      {
+        "combo": "3-2-4",
+        "odds": 241.0
+      },
+      {
+        "combo": "5-1-3",
+        "odds": 247.6
+      },
+      {
+        "combo": "5-1-6",
+        "odds": 251.1
+      },
+      {
+        "combo": "4-3-5",
+        "odds": 254.8
+      },
+      {
+        "combo": "6-1-5",
+        "odds": 256.1
+      },
+      {
+        "combo": "3-5-4",
+        "odds": 257.9
+      },
+      {
+        "combo": "2-1-4",
+        "odds": 265.4
+      },
+      {
+        "combo": "4-3-2",
+        "odds": 271.2
+      },
+      {
+        "combo": "4-5-6",
+        "odds": 271.8
+      },
+      {
+        "combo": "4-6-5",
+        "odds": 288.7
+      },
+      {
+        "combo": "2-3-1",
+        "odds": 296.9
+      },
+      {
+        "combo": "2-1-6",
+        "odds": 304.3
+      },
+      {
+        "combo": "4-5-1",
+        "odds": 310.6
+      },
+      {
+        "combo": "4-6-2",
+        "odds": 331.2
+      },
+      {
+        "combo": "6-3-2",
+        "odds": 333.5
+      },
+      {
+        "combo": "5-6-1",
+        "odds": 340.6
+      },
+      {
+        "combo": "6-2-1",
+        "odds": 372.4
+      },
+      {
+        "combo": "4-2-6",
+        "odds": 393.0
+      },
+      {
+        "combo": "4-5-3",
+        "odds": 393.8
+      },
+      {
+        "combo": "4-2-1",
+        "odds": 396.3
+      },
+      {
+        "combo": "6-2-3",
+        "odds": 406.7
+      },
+      {
+        "combo": "5-1-4",
+        "odds": 409.7
+      },
+      {
+        "combo": "5-6-3",
+        "odds": 410.9
+      },
+      {
+        "combo": "6-5-1",
+        "odds": 418.9
+      },
+      {
+        "combo": "5-3-1",
+        "odds": 423.9
+      },
+      {
+        "combo": "4-2-3",
+        "odds": 430.8
+      },
+      {
+        "combo": "5-3-6",
+        "odds": 476.6
+      },
+      {
+        "combo": "2-1-5",
+        "odds": 477.4
+      },
+      {
+        "combo": "5-1-2",
+        "odds": 478.7
+      },
+      {
+        "combo": "3-5-2",
+        "odds": 486.1
+      },
+      {
+        "combo": "6-5-3",
+        "odds": 494.3
+      },
+      {
+        "combo": "3-2-5",
+        "odds": 511.0
+      },
+      {
+        "combo": "6-3-5",
+        "odds": 511.5
+      },
+      {
+        "combo": "6-4-2",
+        "odds": 585.8
+      },
+      {
+        "combo": "5-4-6",
+        "odds": 590.1
+      },
+      {
+        "combo": "2-4-1",
+        "odds": 599.0
+      },
+      {
+        "combo": "2-6-1",
+        "odds": 600.9
+      },
+      {
+        "combo": "6-2-4",
+        "odds": 604.8
+      },
+      {
+        "combo": "5-3-4",
+        "odds": 612.1
+      },
+      {
+        "combo": "4-2-5",
+        "odds": 619.5
+      },
+      {
+        "combo": "5-6-4",
+        "odds": 623.7
+      },
+      {
+        "combo": "5-4-1",
+        "odds": 624.4
+      },
+      {
+        "combo": "4-5-2",
+        "odds": 642.3
+      },
+      {
+        "combo": "6-4-5",
+        "odds": 654.3
+      },
+      {
+        "combo": "5-4-3",
+        "odds": 665.1
+      },
+      {
+        "combo": "2-3-4",
+        "odds": 675.6
+      },
+      {
+        "combo": "2-3-6",
+        "odds": 682.2
+      },
+      {
+        "combo": "2-4-3",
+        "odds": 805.8
+      },
+      {
+        "combo": "6-5-4",
+        "odds": 833.4
+      },
+      {
+        "combo": "2-6-3",
+        "odds": 886.2
+      },
+      {
+        "combo": "2-4-6",
+        "odds": 909.2
+      },
+      {
+        "combo": "5-6-2",
+        "odds": 987.8
+      },
+      {
+        "combo": "2-5-1",
+        "odds": 994.8
+      },
+      {
+        "combo": "6-2-5",
+        "odds": 1016.0
+      },
+      {
+        "combo": "5-3-2",
+        "odds": 1022.0
+      },
+      {
+        "combo": "5-2-1",
+        "odds": 1066.0
+      },
+      {
+        "combo": "2-6-4",
+        "odds": 1129.0
+      },
+      {
+        "combo": "5-2-3",
+        "odds": 1133.0
+      },
+      {
+        "combo": "5-2-6",
+        "odds": 1184.0
+      },
+      {
+        "combo": "2-3-5",
+        "odds": 1189.0
+      },
+      {
+        "combo": "6-5-2",
+        "odds": 1194.0
+      },
+      {
+        "combo": "5-4-2",
+        "odds": 1369.0
+      },
+      {
+        "combo": "5-2-4",
+        "odds": 1542.0
+      },
+      {
+        "combo": "2-4-5",
+        "odds": 1623.0
+      },
+      {
+        "combo": "2-5-6",
+        "odds": 1938.0
+      },
+      {
+        "combo": "2-5-3",
+        "odds": 1972.0
+      },
+      {
+        "combo": "2-6-5",
+        "odds": 1979.0
+      },
+      {
+        "combo": "2-5-4",
+        "odds": 2231.0
+      }
+    ],
+    "id": "kiryu_01_20250512_R10"
+  }
+]
